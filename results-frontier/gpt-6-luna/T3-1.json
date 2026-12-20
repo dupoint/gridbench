@@ -1,0 +1,20 @@
+{
+ "id": "T3-1",
+ "level": 3,
+ "cells": 49,
+ "correct": 49,
+ "accuracy": 1.0,
+ "solved": true,
+ "parsed": true,
+ "clues": 35,
+ "clues_ok": 35,
+ "progress": 1.0,
+ "seconds": 93.5,
+ "completion_tokens": 22164,
+ "reasoning_tokens": 21814,
+ "prompt_tokens": 1137,
+ "finish_reason": "stop",
+ "answer_source": "content",
+ "content": "```json\n{\"1\": {\"Food\": \"sushi\", \"Colour\": \"yellow\", \"Job\": \"pilot\", \"Pet\": \"parrot\", \"Car\": \"Volvo\", \"Name\": \"Grace\", \"Hobby\": \"gardening\"}, \"2\": {\"Food\": \"curry\", \"Colour\": \"orange\", \"Job\": \"chef\", \"Pet\": \"rabbit\", \"Car\": \"Honda\", \"Name\": \"Bob\", \"Hobby\": \"painting\"}, \"3\": {\"Food\": \"pizza\", \"Colour\": \"red\", \"Job\": \"doctor\", \"Pet\": \"cat\", \"Car\": \"Subaru\", \"Name\": \"Carol\", \"Hobby\": \"fishing\"}, \"4\": {\"Food\": \"pasta\", \"Colour\": \"green\", \"Job\": \"artist\", \"Pet\": \"snake\", \"Car\": \"Mazda\", \"Name\": \"David\", \"Hobby\": \"knitting\"}, \"5\": {\"Food\": \"tacos\", \"Colour\": \"blue\", \"Job\": \"lawyer\", \"Pet\": \"dog\", \"Car\": \"Toyota\", \"Name\": \"Emma\", \"Hobby\": \"hiking\"}, \"6\": {\"Food\": \"soup\", \"Colour\": \"purple\", \"Job\": \"farmer\", \"Pet\": \"horse\", \"Car\": \"Tesla\", \"Name\": \"Frank\", \"Hobby\": \"cycling\"}, \"7\": {\"Food\": \"salad\", \"Colour\": \"white\", \"Job\": \"teacher\", \"Pet\": \"fish\", \"Car\": \"Ford\", \"Name\": \"Alice\", \"Hobby\": \"chess\"}}\n```",
+ "reasoning": ""
+}

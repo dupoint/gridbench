@@ -1,0 +1,26 @@
+{
+ "T5-1:5050010063": {
+  "hyps": 41,
+  "depth": 1,
+  "longest": 3,
+  "chain": 83
+ },
+ "T5-2:5050010110": {
+  "hyps": 85,
+  "depth": 2,
+  "longest": 12,
+  "chain": 293
+ },
+ "T5W-1:5050020006": {
+  "hyps": 77,
+  "depth": 1,
+  "longest": 4,
+  "chain": 151
+ },
+ "T5W-2:5050021": {
+  "hyps": 79,
+  "depth": 1,
+  "longest": 8,
+  "chain": 292
+ }
+}

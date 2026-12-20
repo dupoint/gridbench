@@ -1,0 +1,20 @@
+{
+ "id": "T2-1",
+ "level": 2,
+ "cells": 49,
+ "correct": 49,
+ "accuracy": 1.0,
+ "solved": true,
+ "parsed": true,
+ "clues": 36,
+ "clues_ok": 36,
+ "progress": 1.0,
+ "seconds": 114.8,
+ "completion_tokens": 15647,
+ "reasoning_tokens": 15294,
+ "prompt_tokens": 1118,
+ "finish_reason": "stop",
+ "answer_source": "content",
+ "content": "```json\n{\"1\": {\"Drink\": \"water\", \"Pet\": \"fish\", \"Name\": \"Alice\", \"Car\": \"Tesla\", \"Hobby\": \"hiking\", \"Job\": \"teacher\", \"Food\": \"tacos\"}, \"2\": {\"Drink\": \"coffee\", \"Pet\": \"cat\", \"Name\": \"Grace\", \"Car\": \"Mazda\", \"Hobby\": \"gardening\", \"Job\": \"artist\", \"Food\": \"sushi\"}, \"3\": {\"Drink\": \"lemonade\", \"Pet\": \"snake\", \"Name\": \"Frank\", \"Car\": \"Subaru\", \"Hobby\": \"chess\", \"Job\": \"pilot\", \"Food\": \"salad\"}, \"4\": {\"Drink\": \"milk\", \"Pet\": \"dog\", \"Name\": \"Bob\", \"Car\": \"Toyota\", \"Hobby\": \"fishing\", \"Job\": \"chef\", \"Food\": \"pasta\"}, \"5\": {\"Drink\": \"cocoa\", \"Pet\": \"rabbit\", \"Name\": \"David\", \"Car\": \"Honda\", \"Hobby\": \"knitting\", \"Job\": \"doctor\", \"Food\": \"soup\"}, \"6\": {\"Drink\": \"tea\", \"Pet\": \"parrot\", \"Name\": \"Emma\", \"Car\": \"Ford\", \"Hobby\": \"cycling\", \"Job\": \"lawyer\", \"Food\": \"pizza\"}, \"7\": {\"Drink\": \"juice\", \"Pet\": \"horse\", \"Name\": \"Carol\", \"Car\": \"Volvo\", \"Hobby\": \"painting\", \"Job\": \"farmer\", \"Food\": \"curry\"}}\n```",
+ "reasoning": ""
+}

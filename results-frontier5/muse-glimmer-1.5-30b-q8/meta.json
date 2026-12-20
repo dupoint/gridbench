@@ -1,0 +1,23 @@
+{
+ "puzzles": "frontier5.json",
+ "results": "results-frontier5",
+ "cmd": "run",
+ "name": "glimmer15-q8",
+ "base_url": "http://localhost:8197/v1",
+ "model": "x",
+ "api_key_env": null,
+ "max_tokens": 196608,
+ "max_tokens_field": "max_tokens",
+ "temperature": null,
+ "reasoning_effort": null,
+ "extra": null,
+ "timeout": 3600,
+ "retries": 2,
+ "parallel": 1,
+ "only": null,
+ "stop_after": 0,
+ "force": false,
+ "puzzle_set_seed": 5050,
+ "gridbench_version": "1.3",
+ "started": "2026-12-20 15:36:27"
+}

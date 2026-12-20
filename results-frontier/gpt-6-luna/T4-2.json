@@ -1,0 +1,20 @@
+{
+ "id": "T4-2",
+ "level": 4,
+ "cells": 49,
+ "correct": 49,
+ "accuracy": 1.0,
+ "solved": true,
+ "parsed": true,
+ "clues": 34,
+ "clues_ok": 34,
+ "progress": 1.0,
+ "seconds": 135.4,
+ "completion_tokens": 18123,
+ "reasoning_tokens": 17771,
+ "prompt_tokens": 1115,
+ "finish_reason": "stop",
+ "answer_source": "content",
+ "content": "```json\n{\"1\": {\"Colour\": \"orange\", \"Job\": \"chef\", \"Name\": \"Alice\", \"Hobby\": \"gardening\", \"Car\": \"Toyota\", \"Food\": \"tacos\", \"Drink\": \"water\"}, \"2\": {\"Colour\": \"blue\", \"Job\": \"doctor\", \"Name\": \"Grace\", \"Hobby\": \"knitting\", \"Car\": \"Volvo\", \"Food\": \"curry\", \"Drink\": \"lemonade\"}, \"3\": {\"Colour\": \"green\", \"Job\": \"farmer\", \"Name\": \"Bob\", \"Hobby\": \"painting\", \"Car\": \"Subaru\", \"Food\": \"sushi\", \"Drink\": \"tea\"}, \"4\": {\"Colour\": \"purple\", \"Job\": \"lawyer\", \"Name\": \"Frank\", \"Hobby\": \"fishing\", \"Car\": \"Honda\", \"Food\": \"pizza\", \"Drink\": \"cocoa\"}, \"5\": {\"Colour\": \"yellow\", \"Job\": \"teacher\", \"Name\": \"Carol\", \"Hobby\": \"hiking\", \"Car\": \"Ford\", \"Food\": \"pasta\", \"Drink\": \"juice\"}, \"6\": {\"Colour\": \"red\", \"Job\": \"pilot\", \"Name\": \"David\", \"Hobby\": \"cycling\", \"Car\": \"Tesla\", \"Food\": \"soup\", \"Drink\": \"milk\"}, \"7\": {\"Colour\": \"white\", \"Job\": \"artist\", \"Name\": \"Emma\", \"Hobby\": \"chess\", \"Car\": \"Mazda\", \"Food\": \"salad\", \"Drink\": \"coffee\"}}\n```",
+ "reasoning": ""
+}

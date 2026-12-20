@@ -1,0 +1,23 @@
+{
+ "puzzles": "frontier6.json",
+ "results": "results-frontier6",
+ "cmd": "run",
+ "name": "ds4-1214-t6",
+ "base_url": "http://localhost:8195/v1",
+ "model": "deepseek-v4.1-flash-1214",
+ "api_key_env": null,
+ "max_tokens": 196608,
+ "max_tokens_field": "max_tokens",
+ "temperature": null,
+ "reasoning_effort": null,
+ "extra": null,
+ "timeout": 3600,
+ "retries": 2,
+ "parallel": 1,
+ "only": null,
+ "stop_after": 0,
+ "force": false,
+ "puzzle_set_seed": 6060,
+ "gridbench_version": "1.1",
+ "started": "2026-12-16 17:51:35"
+}

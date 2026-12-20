@@ -1,0 +1,20 @@
+{
+ "id": "T2-2",
+ "level": 2,
+ "cells": 49,
+ "correct": 49,
+ "accuracy": 1.0,
+ "solved": true,
+ "parsed": true,
+ "clues": 37,
+ "clues_ok": 37,
+ "progress": 1.0,
+ "seconds": 257.2,
+ "completion_tokens": 32464,
+ "reasoning_tokens": 32114,
+ "prompt_tokens": 1154,
+ "finish_reason": "stop",
+ "answer_source": "content",
+ "content": "```json\n{\"1\": {\"Hobby\": \"painting\", \"Pet\": \"cat\", \"Job\": \"lawyer\", \"Name\": \"Carol\", \"Car\": \"Toyota\", \"Food\": \"curry\", \"Colour\": \"yellow\"}, \"2\": {\"Hobby\": \"cycling\", \"Pet\": \"dog\", \"Job\": \"farmer\", \"Name\": \"Alice\", \"Car\": \"Mazda\", \"Food\": \"pizza\", \"Colour\": \"green\"}, \"3\": {\"Hobby\": \"gardening\", \"Pet\": \"rabbit\", \"Job\": \"pilot\", \"Name\": \"Frank\", \"Car\": \"Tesla\", \"Food\": \"pasta\", \"Colour\": \"purple\"}, \"4\": {\"Hobby\": \"hiking\", \"Pet\": \"fish\", \"Job\": \"artist\", \"Name\": \"Emma\", \"Car\": \"Ford\", \"Food\": \"tacos\", \"Colour\": \"blue\"}, \"5\": {\"Hobby\": \"fishing\", \"Pet\": \"snake\", \"Job\": \"teacher\", \"Name\": \"David\", \"Car\": \"Subaru\", \"Food\": \"salad\", \"Colour\": \"orange\"}, \"6\": {\"Hobby\": \"knitting\", \"Pet\": \"parrot\", \"Job\": \"doctor\", \"Name\": \"Bob\", \"Car\": \"Honda\", \"Food\": \"sushi\", \"Colour\": \"red\"}, \"7\": {\"Hobby\": \"chess\", \"Pet\": \"horse\", \"Job\": \"chef\", \"Name\": \"Grace\", \"Car\": \"Volvo\", \"Food\": \"soup\", \"Colour\": \"white\"}}\n```",
+ "reasoning": ""
+}

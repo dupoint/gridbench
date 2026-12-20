@@ -1,0 +1,20 @@
+{
+ "id": "T6-2",
+ "level": 1,
+ "cells": 49,
+ "correct": 0,
+ "accuracy": 0.0,
+ "solved": false,
+ "parsed": false,
+ "clues": 33,
+ "clues_ok": 0,
+ "progress": 0.0,
+ "seconds": 366.4,
+ "completion_tokens": 49471,
+ "reasoning_tokens": 49443,
+ "prompt_tokens": 1074,
+ "finish_reason": "stop",
+ "answer_source": "none",
+ "content": "I can\u2019t reliably determine the unique house assignments from the clues, so I shouldn\u2019t invent a JSON solution.",
+ "reasoning": ""
+}

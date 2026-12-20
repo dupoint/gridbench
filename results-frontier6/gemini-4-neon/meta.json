@@ -1,0 +1,23 @@
+{
+ "puzzles": "frontier6.json",
+ "results": "results-frontier6",
+ "cmd": "run",
+ "name": "google-gemini-4-neon",
+ "base_url": "https://openrouter.ai/api/v1",
+ "model": "google/gemini-4-neon",
+ "api_key_env": "OPENROUTER_KEY",
+ "max_tokens": 65536,
+ "max_tokens_field": "max_tokens",
+ "temperature": null,
+ "reasoning_effort": null,
+ "extra": "{\"reasoning\":{\"effort\":\"xhigh\"}}",
+ "timeout": 3600,
+ "retries": 2,
+ "parallel": 2,
+ "only": null,
+ "stop_after": 0,
+ "force": false,
+ "puzzle_set_seed": 6060,
+ "gridbench_version": "1.4",
+ "started": "2026-12-21 02:05:18"
+}

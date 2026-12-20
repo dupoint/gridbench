@@ -1,0 +1,23 @@
+{
+ "puzzles": "frontier5.json",
+ "results": "results-frontier5",
+ "cmd": "run",
+ "name": "anthropic-claude-opus-5.5",
+ "base_url": "https://openrouter.ai/api/v1",
+ "model": "anthropic/claude-opus-5.5",
+ "api_key_env": "OPENROUTER_KEY",
+ "max_tokens": 128000,
+ "max_tokens_field": "max_tokens",
+ "temperature": null,
+ "reasoning_effort": null,
+ "extra": "{\"reasoning\":{\"effort\":\"xhigh\"}}",
+ "timeout": 3600,
+ "retries": 2,
+ "parallel": 2,
+ "only": null,
+ "stop_after": 0,
+ "force": false,
+ "puzzle_set_seed": 5050,
+ "gridbench_version": "1.3",
+ "started": "2026-12-20 17:31:47"
+}

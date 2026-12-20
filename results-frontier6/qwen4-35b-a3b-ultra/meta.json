@@ -1,0 +1,23 @@
+{
+ "puzzles": "frontier6.json",
+ "results": "results-frontier6",
+ "cmd": "run",
+ "name": "qwen4-ultra-5090-192k",
+ "base_url": "http://192.168.1.7:8080/v1",
+ "model": "qwen4-35b-a3b-ultra",
+ "api_key_env": null,
+ "max_tokens": 196608,
+ "max_tokens_field": "max_tokens",
+ "temperature": null,
+ "reasoning_effort": null,
+ "extra": null,
+ "timeout": 3600,
+ "retries": 2,
+ "parallel": 1,
+ "only": null,
+ "stop_after": 0,
+ "force": false,
+ "puzzle_set_seed": 6060,
+ "gridbench_version": "1.4",
+ "started": "2026-12-20 21:17:56"
+}

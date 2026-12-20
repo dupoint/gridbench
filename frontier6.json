@@ -1,0 +1,2451 @@
+{
+ "version": "1.1",
+ "name": "frontier6",
+ "seed": 6060,
+ "levels": [
+  [
+   7,
+   7
+  ],
+  [
+   7,
+   8
+  ]
+ ],
+ "labels": [
+  "T6",
+  "T6W"
+ ],
+ "puzzles": [
+  {
+   "houses": 7,
+   "categories": [
+    "Job",
+    "Hobby",
+    "Colour",
+    "Car",
+    "Name",
+    "Drink",
+    "Pet"
+   ],
+   "values": [
+    [
+     "teacher",
+     "doctor",
+     "pilot",
+     "chef",
+     "lawyer",
+     "artist",
+     "farmer"
+    ],
+    [
+     "chess",
+     "painting",
+     "cycling",
+     "gardening",
+     "fishing",
+     "hiking",
+     "knitting"
+    ],
+    [
+     "red",
+     "green",
+     "blue",
+     "yellow",
+     "white",
+     "purple",
+     "orange"
+    ],
+    [
+     "Toyota",
+     "Ford",
+     "Honda",
+     "Tesla",
+     "Volvo",
+     "Mazda",
+     "Subaru"
+    ],
+    [
+     "Alice",
+     "Bob",
+     "Carol",
+     "David",
+     "Emma",
+     "Frank",
+     "Grace"
+    ],
+    [
+     "tea",
+     "coffee",
+     "milk",
+     "water",
+     "juice",
+     "cocoa",
+     "lemonade"
+    ],
+    [
+     "dog",
+     "cat",
+     "parrot",
+     "rabbit",
+     "horse",
+     "fish",
+     "snake"
+    ]
+   ],
+   "clues": [
+    "The parrot owner lives directly to the left of the doctor.",
+    "The person in the green house and Carol are the same person.",
+    "The person who enjoys painting and the snake owner are the same person.",
+    "The horse owner and the person in the red house are the same person.",
+    "The lawyer lives directly to the left of the rabbit owner.",
+    "The fish owner and the doctor are different people.",
+    "The Honda driver and the milk drinker are the same person.",
+    "The water drinker and the person who enjoys fishing are the same person.",
+    "Bob and the horse owner are the same person.",
+    "The person who enjoys chess and Alice live next to each other.",
+    "The Mazda driver and the person in the white house are the same person.",
+    "Emma lives somewhere to the left of the Honda driver.",
+    "The person who enjoys chess and the milk drinker are different people.",
+    "The Tesla driver lives somewhere to the left of the cocoa drinker.",
+    "The person who enjoys gardening lives somewhere to the left of the cat owner.",
+    "The doctor and the juice drinker live next to each other.",
+    "Emma and the chef are the same person.",
+    "The cat owner and the person who enjoys chess are the same person.",
+    "The dog owner and the person in the blue house are the same person.",
+    "The person who enjoys chess and the fish owner live next to each other.",
+    "The horse owner and the parrot owner live next to each other.",
+    "The person in the white house lives somewhere to the left of Grace.",
+    "The fish owner lives somewhere to the left of Carol.",
+    "The cat owner lives directly to the left of the coffee drinker.",
+    "David and the teacher live next to each other.",
+    "The person who enjoys knitting and Bob are the same person.",
+    "The pilot lives directly to the left of the horse owner.",
+    "The person in the yellow house lives somewhere to the left of the lemonade drinker.",
+    "The cocoa drinker and the chef are the same person.",
+    "The parrot owner and the person in the orange house are the same person.",
+    "Grace and the person in the white house live next to each other.",
+    "The lemonade drinker and the chef live next to each other.",
+    "The Subaru driver and the artist live next to each other.",
+    "The Toyota driver lives directly to the left of the Volvo driver.",
+    "The person in the blue house and the person who enjoys cycling are the same person.",
+    "Frank lives somewhere to the left of Alice.",
+    "The Ford driver and the snake owner are the same person."
+   ],
+   "prompt": "This is a logic puzzle. There are 7 houses in a row, numbered 1 to 7 from left to right. Each house is occupied by one person. Each person has exactly one value from each of the following categories, and no two people share a value within a category:\n\n- Job: teacher, doctor, pilot, chef, lawyer, artist, farmer\n- Hobby: chess, painting, cycling, gardening, fishing, hiking, knitting\n- Colour: red, green, blue, yellow, white, purple, orange\n- Car: Toyota, Ford, Honda, Tesla, Volvo, Mazda, Subaru\n- Name: Alice, Bob, Carol, David, Emma, Frank, Grace\n- Drink: tea, coffee, milk, water, juice, cocoa, lemonade\n- Pet: dog, cat, parrot, rabbit, horse, fish, snake\n\n\"Directly to the left of\" means in the house numbered exactly one lower. \"Somewhere to the left of\" means in any lower-numbered house. \"Next to each other\" means in adjacent houses. \"The same person\" means one person holds both values; \"different people\" means they do not.\n\nClues:\n1. The parrot owner lives directly to the left of the doctor.\n2. The person in the green house and Carol are the same person.\n3. The person who enjoys painting and the snake owner are the same person.\n4. The horse owner and the person in the red house are the same person.\n5. The lawyer lives directly to the left of the rabbit owner.\n6. The fish owner and the doctor are different people.\n7. The Honda driver and the milk drinker are the same person.\n8. The water drinker and the person who enjoys fishing are the same person.\n9. Bob and the horse owner are the same person.\n10. The person who enjoys chess and Alice live next to each other.\n11. The Mazda driver and the person in the white house are the same person.\n12. Emma lives somewhere to the left of the Honda driver.\n13. The person who enjoys chess and the milk drinker are different people.\n14. The Tesla driver lives somewhere to the left of the cocoa drinker.\n15. The person who enjoys gardening lives somewhere to the left of the cat owner.\n16. The doctor and the juice drinker live next to each other.\n17. Emma and the chef are the same person.\n18. The cat owner and the person who enjoys chess are the same person.\n19. The dog owner and the person in the blue house are the same person.\n20. The person who enjoys chess and the fish owner live next to each other.\n21. The horse owner and the parrot owner live next to each other.\n22. The person in the white house lives somewhere to the left of Grace.\n23. The fish owner lives somewhere to the left of Carol.\n24. The cat owner lives directly to the left of the coffee drinker.\n25. David and the teacher live next to each other.\n26. The person who enjoys knitting and Bob are the same person.\n27. The pilot lives directly to the left of the horse owner.\n28. The person in the yellow house lives somewhere to the left of the lemonade drinker.\n29. The cocoa drinker and the chef are the same person.\n30. The parrot owner and the person in the orange house are the same person.\n31. Grace and the person in the white house live next to each other.\n32. The lemonade drinker and the chef live next to each other.\n33. The Subaru driver and the artist live next to each other.\n34. The Toyota driver lives directly to the left of the Volvo driver.\n35. The person in the blue house and the person who enjoys cycling are the same person.\n36. Frank lives somewhere to the left of Alice.\n37. The Ford driver and the snake owner are the same person.\n\nThe clues have exactly one solution. Work it out, then give your final answer as a single JSON object inside a ```json code block, mapping each house number to that person's value in every category, in exactly this format:\n\n```json\n{\"1\": {\"Job\": \"...\", \"Hobby\": \"...\", \"Colour\": \"...\", \"Car\": \"...\", \"Name\": \"...\", \"Drink\": \"...\", \"Pet\": \"...\"}, \"2\": {\"Job\": \"...\", \"Hobby\": \"...\", \"Colour\": \"...\", \"Car\": \"...\", \"Name\": \"...\", \"Drink\": \"...\", \"Pet\": \"...\"}, \"3\": {\"Job\": \"...\", \"Hobby\": \"...\", \"Colour\": \"...\", \"Car\": \"...\", \"Name\": \"...\", \"Drink\": \"...\", \"Pet\": \"...\"}, \"4\": {\"Job\": \"...\", \"Hobby\": \"...\", \"Colour\": \"...\", \"Car\": \"...\", \"Name\": \"...\", \"Drink\": \"...\", \"Pet\": \"...\"}, \"5\": {\"Job\": \"...\", \"Hobby\": \"...\", \"Colour\": \"...\", \"Car\": \"...\", \"Name\": \"...\", \"Drink\": \"...\", \"Pet\": \"...\"}, \"6\": {\"Job\": \"...\", \"Hobby\": \"...\", \"Colour\": \"...\", \"Car\": \"...\", \"Name\": \"...\", \"Drink\": \"...\", \"Pet\": \"...\"}, \"7\": {\"Job\": \"...\", \"Hobby\": \"...\", \"Colour\": \"...\", \"Car\": \"...\", \"Name\": \"...\", \"Drink\": \"...\", \"Pet\": \"...\"}}\n```",
+   "answer": {
+    "1": {
+     "Job": "pilot",
+     "Hobby": "fishing",
+     "Colour": "orange",
+     "Car": "Toyota",
+     "Name": "Frank",
+     "Drink": "water",
+     "Pet": "parrot"
+    },
+    "2": {
+     "Job": "doctor",
+     "Hobby": "knitting",
+     "Colour": "red",
+     "Car": "Volvo",
+     "Name": "Bob",
+     "Drink": "tea",
+     "Pet": "horse"
+    },
+    "3": {
+     "Job": "farmer",
+     "Hobby": "painting",
+     "Colour": "yellow",
+     "Car": "Ford",
+     "Name": "David",
+     "Drink": "juice",
+     "Pet": "snake"
+    },
+    "4": {
+     "Job": "teacher",
+     "Hobby": "gardening",
+     "Colour": "purple",
+     "Car": "Tesla",
+     "Name": "Alice",
+     "Drink": "lemonade",
+     "Pet": "fish"
+    },
+    "5": {
+     "Job": "chef",
+     "Hobby": "chess",
+     "Colour": "white",
+     "Car": "Mazda",
+     "Name": "Emma",
+     "Drink": "cocoa",
+     "Pet": "cat"
+    },
+    "6": {
+     "Job": "lawyer",
+     "Hobby": "cycling",
+     "Colour": "blue",
+     "Car": "Subaru",
+     "Name": "Grace",
+     "Drink": "coffee",
+     "Pet": "dog"
+    },
+    "7": {
+     "Job": "artist",
+     "Hobby": "hiking",
+     "Colour": "green",
+     "Car": "Honda",
+     "Name": "Carol",
+     "Drink": "milk",
+     "Pet": "rabbit"
+    }
+   },
+   "seed": 6060001000000246,
+   "difficulty": 43,
+   "relational": true,
+   "clue_data": [
+    {
+     "type": "leftimm",
+     "a": [
+      6,
+      2
+     ],
+     "b": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      2,
+      1
+     ],
+     "b": [
+      4,
+      2
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      1,
+      1
+     ],
+     "b": [
+      6,
+      6
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      6,
+      4
+     ],
+     "b": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      0,
+      4
+     ],
+     "b": [
+      6,
+      3
+     ]
+    },
+    {
+     "type": "notsame",
+     "a": [
+      6,
+      5
+     ],
+     "b": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      3,
+      2
+     ],
+     "b": [
+      5,
+      2
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      5,
+      3
+     ],
+     "b": [
+      1,
+      4
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      4,
+      1
+     ],
+     "b": [
+      6,
+      4
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      1,
+      0
+     ],
+     "b": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      3,
+      5
+     ],
+     "b": [
+      2,
+      4
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      4,
+      4
+     ],
+     "b": [
+      3,
+      2
+     ]
+    },
+    {
+     "type": "notsame",
+     "a": [
+      1,
+      0
+     ],
+     "b": [
+      5,
+      2
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      3,
+      3
+     ],
+     "b": [
+      5,
+      5
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      1,
+      3
+     ],
+     "b": [
+      6,
+      1
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      0,
+      1
+     ],
+     "b": [
+      5,
+      4
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      4,
+      4
+     ],
+     "b": [
+      0,
+      3
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      6,
+      1
+     ],
+     "b": [
+      1,
+      0
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      6,
+      0
+     ],
+     "b": [
+      2,
+      2
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      1,
+      0
+     ],
+     "b": [
+      6,
+      5
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      6,
+      4
+     ],
+     "b": [
+      6,
+      2
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      2,
+      4
+     ],
+     "b": [
+      4,
+      6
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      6,
+      5
+     ],
+     "b": [
+      4,
+      2
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      6,
+      1
+     ],
+     "b": [
+      5,
+      1
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      4,
+      3
+     ],
+     "b": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      1,
+      6
+     ],
+     "b": [
+      4,
+      1
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      0,
+      2
+     ],
+     "b": [
+      6,
+      4
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      2,
+      3
+     ],
+     "b": [
+      5,
+      6
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      5,
+      5
+     ],
+     "b": [
+      0,
+      3
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      6,
+      2
+     ],
+     "b": [
+      2,
+      6
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      4,
+      6
+     ],
+     "b": [
+      2,
+      4
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      5,
+      6
+     ],
+     "b": [
+      0,
+      3
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      3,
+      6
+     ],
+     "b": [
+      0,
+      5
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      3,
+      0
+     ],
+     "b": [
+      3,
+      4
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      2,
+      2
+     ],
+     "b": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      4,
+      5
+     ],
+     "b": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      3,
+      1
+     ],
+     "b": [
+      6,
+      6
+     ]
+    }
+   ],
+   "chains": {
+    "hyps": 95,
+    "depth": 2,
+    "longest": 20,
+    "chain": 431
+   },
+   "id": "T6-1",
+   "level": 1
+  },
+  {
+   "houses": 7,
+   "categories": [
+    "Food",
+    "Colour",
+    "Drink",
+    "Pet",
+    "Car",
+    "Job",
+    "Name"
+   ],
+   "values": [
+    [
+     "pizza",
+     "sushi",
+     "pasta",
+     "curry",
+     "tacos",
+     "salad",
+     "soup"
+    ],
+    [
+     "red",
+     "green",
+     "blue",
+     "yellow",
+     "white",
+     "purple",
+     "orange"
+    ],
+    [
+     "tea",
+     "coffee",
+     "milk",
+     "water",
+     "juice",
+     "cocoa",
+     "lemonade"
+    ],
+    [
+     "dog",
+     "cat",
+     "parrot",
+     "rabbit",
+     "horse",
+     "fish",
+     "snake"
+    ],
+    [
+     "Toyota",
+     "Ford",
+     "Honda",
+     "Tesla",
+     "Volvo",
+     "Mazda",
+     "Subaru"
+    ],
+    [
+     "teacher",
+     "doctor",
+     "pilot",
+     "chef",
+     "lawyer",
+     "artist",
+     "farmer"
+    ],
+    [
+     "Alice",
+     "Bob",
+     "Carol",
+     "David",
+     "Emma",
+     "Frank",
+     "Grace"
+    ]
+   ],
+   "clues": [
+    "The person in the white house lives directly to the left of the person who eats curry.",
+    "The teacher and the snake owner are the same person.",
+    "The Volvo driver lives directly to the left of the person who eats salad.",
+    "The person who eats curry and the parrot owner are the same person.",
+    "The Volvo driver and the milk drinker are the same person.",
+    "The horse owner lives directly to the left of the cocoa drinker.",
+    "Carol and the person in the yellow house live next to each other.",
+    "Frank and the teacher live next to each other.",
+    "The Mazda driver and the juice drinker are the same person.",
+    "The cat owner lives directly to the left of the Ford driver.",
+    "The pilot and Emma live next to each other.",
+    "The person who eats tacos and the person who eats pasta live next to each other.",
+    "The person in the orange house lives directly to the left of the person who eats soup.",
+    "The person in the blue house and Emma are the same person.",
+    "The doctor and the person who eats tacos are the same person.",
+    "The Honda driver and the lemonade drinker are the same person.",
+    "The pilot and the rabbit owner are the same person.",
+    "The lawyer and the horse owner are the same person.",
+    "The Subaru driver and Alice live next to each other.",
+    "The pilot lives directly to the left of the teacher.",
+    "The artist lives somewhere to the left of the lemonade drinker.",
+    "David lives somewhere to the left of the horse owner.",
+    "The person in the green house and Carol are the same person.",
+    "The water drinker and the Subaru driver are the same person.",
+    "The Tesla driver and the person who eats pizza live next to each other.",
+    "The dog owner and the teacher live next to each other.",
+    "The coffee drinker lives directly to the left of the chef.",
+    "The person in the green house lives directly to the left of Bob.",
+    "The Mazda driver and Alice are the same person.",
+    "The person who eats soup and Frank are different people.",
+    "The tea drinker and the farmer are the same person.",
+    "The person who eats salad lives directly to the left of the person in the orange house.",
+    "The person in the purple house and the Mazda driver are the same person."
+   ],
+   "prompt": "This is a logic puzzle. There are 7 houses in a row, numbered 1 to 7 from left to right. Each house is occupied by one person. Each person has exactly one value from each of the following categories, and no two people share a value within a category:\n\n- Food: pizza, sushi, pasta, curry, tacos, salad, soup\n- Colour: red, green, blue, yellow, white, purple, orange\n- Drink: tea, coffee, milk, water, juice, cocoa, lemonade\n- Pet: dog, cat, parrot, rabbit, horse, fish, snake\n- Car: Toyota, Ford, Honda, Tesla, Volvo, Mazda, Subaru\n- Job: teacher, doctor, pilot, chef, lawyer, artist, farmer\n- Name: Alice, Bob, Carol, David, Emma, Frank, Grace\n\n\"Directly to the left of\" means in the house numbered exactly one lower. \"Somewhere to the left of\" means in any lower-numbered house. \"Next to each other\" means in adjacent houses. \"The same person\" means one person holds both values; \"different people\" means they do not.\n\nClues:\n1. The person in the white house lives directly to the left of the person who eats curry.\n2. The teacher and the snake owner are the same person.\n3. The Volvo driver lives directly to the left of the person who eats salad.\n4. The person who eats curry and the parrot owner are the same person.\n5. The Volvo driver and the milk drinker are the same person.\n6. The horse owner lives directly to the left of the cocoa drinker.\n7. Carol and the person in the yellow house live next to each other.\n8. Frank and the teacher live next to each other.\n9. The Mazda driver and the juice drinker are the same person.\n10. The cat owner lives directly to the left of the Ford driver.\n11. The pilot and Emma live next to each other.\n12. The person who eats tacos and the person who eats pasta live next to each other.\n13. The person in the orange house lives directly to the left of the person who eats soup.\n14. The person in the blue house and Emma are the same person.\n15. The doctor and the person who eats tacos are the same person.\n16. The Honda driver and the lemonade drinker are the same person.\n17. The pilot and the rabbit owner are the same person.\n18. The lawyer and the horse owner are the same person.\n19. The Subaru driver and Alice live next to each other.\n20. The pilot lives directly to the left of the teacher.\n21. The artist lives somewhere to the left of the lemonade drinker.\n22. David lives somewhere to the left of the horse owner.\n23. The person in the green house and Carol are the same person.\n24. The water drinker and the Subaru driver are the same person.\n25. The Tesla driver and the person who eats pizza live next to each other.\n26. The dog owner and the teacher live next to each other.\n27. The coffee drinker lives directly to the left of the chef.\n28. The person in the green house lives directly to the left of Bob.\n29. The Mazda driver and Alice are the same person.\n30. The person who eats soup and Frank are different people.\n31. The tea drinker and the farmer are the same person.\n32. The person who eats salad lives directly to the left of the person in the orange house.\n33. The person in the purple house and the Mazda driver are the same person.\n\nThe clues have exactly one solution. Work it out, then give your final answer as a single JSON object inside a ```json code block, mapping each house number to that person's value in every category, in exactly this format:\n\n```json\n{\"1\": {\"Food\": \"...\", \"Colour\": \"...\", \"Drink\": \"...\", \"Pet\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Name\": \"...\"}, \"2\": {\"Food\": \"...\", \"Colour\": \"...\", \"Drink\": \"...\", \"Pet\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Name\": \"...\"}, \"3\": {\"Food\": \"...\", \"Colour\": \"...\", \"Drink\": \"...\", \"Pet\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Name\": \"...\"}, \"4\": {\"Food\": \"...\", \"Colour\": \"...\", \"Drink\": \"...\", \"Pet\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Name\": \"...\"}, \"5\": {\"Food\": \"...\", \"Colour\": \"...\", \"Drink\": \"...\", \"Pet\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Name\": \"...\"}, \"6\": {\"Food\": \"...\", \"Colour\": \"...\", \"Drink\": \"...\", \"Pet\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Name\": \"...\"}, \"7\": {\"Food\": \"...\", \"Colour\": \"...\", \"Drink\": \"...\", \"Pet\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Name\": \"...\"}}\n```",
+   "answer": {
+    "1": {
+     "Food": "sushi",
+     "Colour": "yellow",
+     "Drink": "tea",
+     "Pet": "fish",
+     "Car": "Tesla",
+     "Job": "farmer",
+     "Name": "David"
+    },
+    "2": {
+     "Food": "pizza",
+     "Colour": "green",
+     "Drink": "milk",
+     "Pet": "cat",
+     "Car": "Volvo",
+     "Job": "artist",
+     "Name": "Carol"
+    },
+    "3": {
+     "Food": "salad",
+     "Colour": "white",
+     "Drink": "coffee",
+     "Pet": "horse",
+     "Car": "Ford",
+     "Job": "lawyer",
+     "Name": "Bob"
+    },
+    "4": {
+     "Food": "curry",
+     "Colour": "orange",
+     "Drink": "cocoa",
+     "Pet": "parrot",
+     "Car": "Toyota",
+     "Job": "chef",
+     "Name": "Grace"
+    },
+    "5": {
+     "Food": "soup",
+     "Colour": "purple",
+     "Drink": "juice",
+     "Pet": "rabbit",
+     "Car": "Mazda",
+     "Job": "pilot",
+     "Name": "Alice"
+    },
+    "6": {
+     "Food": "pasta",
+     "Colour": "blue",
+     "Drink": "water",
+     "Pet": "snake",
+     "Car": "Subaru",
+     "Job": "teacher",
+     "Name": "Emma"
+    },
+    "7": {
+     "Food": "tacos",
+     "Colour": "red",
+     "Drink": "lemonade",
+     "Pet": "dog",
+     "Car": "Honda",
+     "Job": "doctor",
+     "Name": "Frank"
+    }
+   },
+   "seed": 6060001001000975,
+   "difficulty": 95,
+   "relational": true,
+   "clue_data": [
+    {
+     "type": "leftimm",
+     "a": [
+      1,
+      4
+     ],
+     "b": [
+      0,
+      3
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      5,
+      0
+     ],
+     "b": [
+      3,
+      6
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      4,
+      4
+     ],
+     "b": [
+      0,
+      5
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      0,
+      3
+     ],
+     "b": [
+      3,
+      2
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      4,
+      4
+     ],
+     "b": [
+      2,
+      2
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      3,
+      4
+     ],
+     "b": [
+      2,
+      5
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      6,
+      2
+     ],
+     "b": [
+      1,
+      3
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      6,
+      5
+     ],
+     "b": [
+      5,
+      0
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      4,
+      5
+     ],
+     "b": [
+      2,
+      4
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      3,
+      1
+     ],
+     "b": [
+      4,
+      1
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      5,
+      2
+     ],
+     "b": [
+      6,
+      4
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      0,
+      4
+     ],
+     "b": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      1,
+      6
+     ],
+     "b": [
+      0,
+      6
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      1,
+      2
+     ],
+     "b": [
+      6,
+      4
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      5,
+      1
+     ],
+     "b": [
+      0,
+      4
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      4,
+      2
+     ],
+     "b": [
+      2,
+      6
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      5,
+      2
+     ],
+     "b": [
+      3,
+      3
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      5,
+      4
+     ],
+     "b": [
+      3,
+      4
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      4,
+      6
+     ],
+     "b": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      5,
+      2
+     ],
+     "b": [
+      5,
+      0
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      5,
+      5
+     ],
+     "b": [
+      2,
+      6
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      6,
+      3
+     ],
+     "b": [
+      3,
+      4
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      1,
+      1
+     ],
+     "b": [
+      6,
+      2
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      2,
+      3
+     ],
+     "b": [
+      4,
+      6
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      4,
+      3
+     ],
+     "b": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      3,
+      0
+     ],
+     "b": [
+      5,
+      0
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      2,
+      1
+     ],
+     "b": [
+      5,
+      3
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      1,
+      1
+     ],
+     "b": [
+      6,
+      1
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      4,
+      5
+     ],
+     "b": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "notsame",
+     "a": [
+      0,
+      6
+     ],
+     "b": [
+      6,
+      5
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      2,
+      0
+     ],
+     "b": [
+      5,
+      6
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      0,
+      5
+     ],
+     "b": [
+      1,
+      6
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      1,
+      5
+     ],
+     "b": [
+      4,
+      5
+     ]
+    }
+   ],
+   "chains": {
+    "hyps": 99,
+    "depth": 2,
+    "longest": 15,
+    "chain": 357
+   },
+   "id": "T6-2",
+   "level": 1
+  },
+  {
+   "houses": 7,
+   "categories": [
+    "Hobby",
+    "Name",
+    "Colour",
+    "Food",
+    "Pet",
+    "Drink",
+    "Car",
+    "Job"
+   ],
+   "values": [
+    [
+     "chess",
+     "painting",
+     "cycling",
+     "gardening",
+     "fishing",
+     "hiking",
+     "knitting"
+    ],
+    [
+     "Alice",
+     "Bob",
+     "Carol",
+     "David",
+     "Emma",
+     "Frank",
+     "Grace"
+    ],
+    [
+     "red",
+     "green",
+     "blue",
+     "yellow",
+     "white",
+     "purple",
+     "orange"
+    ],
+    [
+     "pizza",
+     "sushi",
+     "pasta",
+     "curry",
+     "tacos",
+     "salad",
+     "soup"
+    ],
+    [
+     "dog",
+     "cat",
+     "parrot",
+     "rabbit",
+     "horse",
+     "fish",
+     "snake"
+    ],
+    [
+     "tea",
+     "coffee",
+     "milk",
+     "water",
+     "juice",
+     "cocoa",
+     "lemonade"
+    ],
+    [
+     "Toyota",
+     "Ford",
+     "Honda",
+     "Tesla",
+     "Volvo",
+     "Mazda",
+     "Subaru"
+    ],
+    [
+     "teacher",
+     "doctor",
+     "pilot",
+     "chef",
+     "lawyer",
+     "artist",
+     "farmer"
+    ]
+   ],
+   "clues": [
+    "The person who eats salad lives directly to the left of the pilot.",
+    "The person who enjoys fishing and the cat owner are the same person.",
+    "The person who enjoys painting and the dog owner are the same person.",
+    "The person in the blue house lives directly to the left of the fish owner.",
+    "The person who eats pizza and the person who enjoys gardening are the same person.",
+    "David lives somewhere to the left of the person who enjoys hiking.",
+    "The horse owner and the person who enjoys hiking live next to each other.",
+    "Grace and the pilot are the same person.",
+    "Carol lives directly to the left of the Ford driver.",
+    "Frank and the person who eats soup live next to each other.",
+    "The person who eats pasta and the person in the green house are the same person.",
+    "The coffee drinker and the Honda driver are the same person.",
+    "The person who enjoys hiking lives directly to the left of the Mazda driver.",
+    "The person who enjoys knitting and the person in the yellow house are the same person.",
+    "The lawyer and the person who eats salad are the same person.",
+    "The doctor and the coffee drinker live next to each other.",
+    "The person in the orange house and the Toyota driver are the same person.",
+    "The lemonade drinker lives directly to the left of the person who enjoys fishing.",
+    "The person in the green house and Alice are the same person.",
+    "The Volvo driver and the horse owner are the same person.",
+    "The snake owner and the water drinker are the same person.",
+    "The teacher and Grace live next to each other.",
+    "The person who eats curry lives directly to the left of the coffee drinker.",
+    "Emma and the person in the white house are the same person.",
+    "The Tesla driver lives directly to the left of the person in the red house.",
+    "The person who eats soup and the Toyota driver are the same person.",
+    "The person who eats tacos and the Tesla driver are the same person.",
+    "The person who enjoys cycling lives directly to the left of the farmer.",
+    "The person who enjoys chess lives somewhere to the left of Alice.",
+    "Emma lives directly to the left of the snake owner.",
+    "The tea drinker and the cat owner are the same person.",
+    "The milk drinker and Grace live next to each other.",
+    "The dog owner lives somewhere to the left of the chef.",
+    "The Toyota driver lives somewhere to the left of the rabbit owner.",
+    "The pilot and the person in the blue house are the same person.",
+    "The person who enjoys gardening lives somewhere to the left of the cocoa drinker.",
+    "The fish owner lives somewhere to the left of the person who enjoys knitting."
+   ],
+   "prompt": "This is a logic puzzle. There are 7 houses in a row, numbered 1 to 7 from left to right. Each house is occupied by one person. Each person has exactly one value from each of the following categories, and no two people share a value within a category:\n\n- Hobby: chess, painting, cycling, gardening, fishing, hiking, knitting\n- Name: Alice, Bob, Carol, David, Emma, Frank, Grace\n- Colour: red, green, blue, yellow, white, purple, orange\n- Food: pizza, sushi, pasta, curry, tacos, salad, soup\n- Pet: dog, cat, parrot, rabbit, horse, fish, snake\n- Drink: tea, coffee, milk, water, juice, cocoa, lemonade\n- Car: Toyota, Ford, Honda, Tesla, Volvo, Mazda, Subaru\n- Job: teacher, doctor, pilot, chef, lawyer, artist, farmer\n\n\"Directly to the left of\" means in the house numbered exactly one lower. \"Somewhere to the left of\" means in any lower-numbered house. \"Next to each other\" means in adjacent houses. \"The same person\" means one person holds both values; \"different people\" means they do not.\n\nClues:\n1. The person who eats salad lives directly to the left of the pilot.\n2. The person who enjoys fishing and the cat owner are the same person.\n3. The person who enjoys painting and the dog owner are the same person.\n4. The person in the blue house lives directly to the left of the fish owner.\n5. The person who eats pizza and the person who enjoys gardening are the same person.\n6. David lives somewhere to the left of the person who enjoys hiking.\n7. The horse owner and the person who enjoys hiking live next to each other.\n8. Grace and the pilot are the same person.\n9. Carol lives directly to the left of the Ford driver.\n10. Frank and the person who eats soup live next to each other.\n11. The person who eats pasta and the person in the green house are the same person.\n12. The coffee drinker and the Honda driver are the same person.\n13. The person who enjoys hiking lives directly to the left of the Mazda driver.\n14. The person who enjoys knitting and the person in the yellow house are the same person.\n15. The lawyer and the person who eats salad are the same person.\n16. The doctor and the coffee drinker live next to each other.\n17. The person in the orange house and the Toyota driver are the same person.\n18. The lemonade drinker lives directly to the left of the person who enjoys fishing.\n19. The person in the green house and Alice are the same person.\n20. The Volvo driver and the horse owner are the same person.\n21. The snake owner and the water drinker are the same person.\n22. The teacher and Grace live next to each other.\n23. The person who eats curry lives directly to the left of the coffee drinker.\n24. Emma and the person in the white house are the same person.\n25. The Tesla driver lives directly to the left of the person in the red house.\n26. The person who eats soup and the Toyota driver are the same person.\n27. The person who eats tacos and the Tesla driver are the same person.\n28. The person who enjoys cycling lives directly to the left of the farmer.\n29. The person who enjoys chess lives somewhere to the left of Alice.\n30. Emma lives directly to the left of the snake owner.\n31. The tea drinker and the cat owner are the same person.\n32. The milk drinker and Grace live next to each other.\n33. The dog owner lives somewhere to the left of the chef.\n34. The Toyota driver lives somewhere to the left of the rabbit owner.\n35. The pilot and the person in the blue house are the same person.\n36. The person who enjoys gardening lives somewhere to the left of the cocoa drinker.\n37. The fish owner lives somewhere to the left of the person who enjoys knitting.\n\nThe clues have exactly one solution. Work it out, then give your final answer as a single JSON object inside a ```json code block, mapping each house number to that person's value in every category, in exactly this format:\n\n```json\n{\"1\": {\"Hobby\": \"...\", \"Name\": \"...\", \"Colour\": \"...\", \"Food\": \"...\", \"Pet\": \"...\", \"Drink\": \"...\", \"Car\": \"...\", \"Job\": \"...\"}, \"2\": {\"Hobby\": \"...\", \"Name\": \"...\", \"Colour\": \"...\", \"Food\": \"...\", \"Pet\": \"...\", \"Drink\": \"...\", \"Car\": \"...\", \"Job\": \"...\"}, \"3\": {\"Hobby\": \"...\", \"Name\": \"...\", \"Colour\": \"...\", \"Food\": \"...\", \"Pet\": \"...\", \"Drink\": \"...\", \"Car\": \"...\", \"Job\": \"...\"}, \"4\": {\"Hobby\": \"...\", \"Name\": \"...\", \"Colour\": \"...\", \"Food\": \"...\", \"Pet\": \"...\", \"Drink\": \"...\", \"Car\": \"...\", \"Job\": \"...\"}, \"5\": {\"Hobby\": \"...\", \"Name\": \"...\", \"Colour\": \"...\", \"Food\": \"...\", \"Pet\": \"...\", \"Drink\": \"...\", \"Car\": \"...\", \"Job\": \"...\"}, \"6\": {\"Hobby\": \"...\", \"Name\": \"...\", \"Colour\": \"...\", \"Food\": \"...\", \"Pet\": \"...\", \"Drink\": \"...\", \"Car\": \"...\", \"Job\": \"...\"}, \"7\": {\"Hobby\": \"...\", \"Name\": \"...\", \"Colour\": \"...\", \"Food\": \"...\", \"Pet\": \"...\", \"Drink\": \"...\", \"Car\": \"...\", \"Job\": \"...\"}}\n```",
+   "answer": {
+    "1": {
+     "Hobby": "chess",
+     "Name": "David",
+     "Colour": "purple",
+     "Food": "curry",
+     "Pet": "horse",
+     "Drink": "juice",
+     "Car": "Volvo",
+     "Job": "doctor"
+    },
+    "2": {
+     "Hobby": "hiking",
+     "Name": "Emma",
+     "Colour": "white",
+     "Food": "salad",
+     "Pet": "parrot",
+     "Drink": "coffee",
+     "Car": "Honda",
+     "Job": "lawyer"
+    },
+    "3": {
+     "Hobby": "gardening",
+     "Name": "Grace",
+     "Colour": "blue",
+     "Food": "pizza",
+     "Pet": "snake",
+     "Drink": "water",
+     "Car": "Mazda",
+     "Job": "pilot"
+    },
+    "4": {
+     "Hobby": "cycling",
+     "Name": "Bob",
+     "Colour": "orange",
+     "Food": "soup",
+     "Pet": "fish",
+     "Drink": "milk",
+     "Car": "Toyota",
+     "Job": "teacher"
+    },
+    "5": {
+     "Hobby": "knitting",
+     "Name": "Frank",
+     "Colour": "yellow",
+     "Food": "tacos",
+     "Pet": "rabbit",
+     "Drink": "cocoa",
+     "Car": "Tesla",
+     "Job": "farmer"
+    },
+    "6": {
+     "Hobby": "painting",
+     "Name": "Carol",
+     "Colour": "red",
+     "Food": "sushi",
+     "Pet": "dog",
+     "Drink": "lemonade",
+     "Car": "Subaru",
+     "Job": "artist"
+    },
+    "7": {
+     "Hobby": "fishing",
+     "Name": "Alice",
+     "Colour": "green",
+     "Food": "pasta",
+     "Pet": "cat",
+     "Drink": "tea",
+     "Car": "Ford",
+     "Job": "chef"
+    }
+   },
+   "seed": 6060020028,
+   "difficulty": 117,
+   "relational": true,
+   "clue_data": [
+    {
+     "type": "leftimm",
+     "a": [
+      3,
+      5
+     ],
+     "b": [
+      7,
+      2
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      0,
+      4
+     ],
+     "b": [
+      4,
+      1
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      0,
+      1
+     ],
+     "b": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      2,
+      2
+     ],
+     "b": [
+      4,
+      5
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      3,
+      0
+     ],
+     "b": [
+      0,
+      3
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      1,
+      3
+     ],
+     "b": [
+      0,
+      5
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      4,
+      4
+     ],
+     "b": [
+      0,
+      5
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      1,
+      6
+     ],
+     "b": [
+      7,
+      2
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      1,
+      2
+     ],
+     "b": [
+      6,
+      1
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      1,
+      5
+     ],
+     "b": [
+      3,
+      6
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      3,
+      2
+     ],
+     "b": [
+      2,
+      1
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      5,
+      1
+     ],
+     "b": [
+      6,
+      2
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      0,
+      5
+     ],
+     "b": [
+      6,
+      5
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      0,
+      6
+     ],
+     "b": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      7,
+      4
+     ],
+     "b": [
+      3,
+      5
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      7,
+      1
+     ],
+     "b": [
+      5,
+      1
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      2,
+      6
+     ],
+     "b": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      5,
+      6
+     ],
+     "b": [
+      0,
+      4
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      2,
+      1
+     ],
+     "b": [
+      1,
+      0
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      6,
+      4
+     ],
+     "b": [
+      4,
+      4
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      4,
+      6
+     ],
+     "b": [
+      5,
+      3
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      7,
+      0
+     ],
+     "b": [
+      1,
+      6
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      3,
+      3
+     ],
+     "b": [
+      5,
+      1
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      1,
+      4
+     ],
+     "b": [
+      2,
+      4
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      6,
+      3
+     ],
+     "b": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      3,
+      6
+     ],
+     "b": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      3,
+      4
+     ],
+     "b": [
+      6,
+      3
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      0,
+      2
+     ],
+     "b": [
+      7,
+      6
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      1,
+      0
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      1,
+      4
+     ],
+     "b": [
+      4,
+      6
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      5,
+      0
+     ],
+     "b": [
+      4,
+      1
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      5,
+      2
+     ],
+     "b": [
+      1,
+      6
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      4,
+      0
+     ],
+     "b": [
+      7,
+      3
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      6,
+      0
+     ],
+     "b": [
+      4,
+      3
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      7,
+      2
+     ],
+     "b": [
+      2,
+      2
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      0,
+      3
+     ],
+     "b": [
+      5,
+      5
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      4,
+      5
+     ],
+     "b": [
+      0,
+      6
+     ]
+    }
+   ],
+   "chains": {
+    "hyps": 88,
+    "depth": 2,
+    "longest": 13,
+    "chain": 403
+   },
+   "id": "T6W-1",
+   "level": 2
+  },
+  {
+   "houses": 7,
+   "categories": [
+    "Pet",
+    "Drink",
+    "Food",
+    "Car",
+    "Job",
+    "Colour",
+    "Name",
+    "Hobby"
+   ],
+   "values": [
+    [
+     "dog",
+     "cat",
+     "parrot",
+     "rabbit",
+     "horse",
+     "fish",
+     "snake"
+    ],
+    [
+     "tea",
+     "coffee",
+     "milk",
+     "water",
+     "juice",
+     "cocoa",
+     "lemonade"
+    ],
+    [
+     "pizza",
+     "sushi",
+     "pasta",
+     "curry",
+     "tacos",
+     "salad",
+     "soup"
+    ],
+    [
+     "Toyota",
+     "Ford",
+     "Honda",
+     "Tesla",
+     "Volvo",
+     "Mazda",
+     "Subaru"
+    ],
+    [
+     "teacher",
+     "doctor",
+     "pilot",
+     "chef",
+     "lawyer",
+     "artist",
+     "farmer"
+    ],
+    [
+     "red",
+     "green",
+     "blue",
+     "yellow",
+     "white",
+     "purple",
+     "orange"
+    ],
+    [
+     "Alice",
+     "Bob",
+     "Carol",
+     "David",
+     "Emma",
+     "Frank",
+     "Grace"
+    ],
+    [
+     "chess",
+     "painting",
+     "cycling",
+     "gardening",
+     "fishing",
+     "hiking",
+     "knitting"
+    ]
+   ],
+   "clues": [
+    "The person who enjoys painting lives somewhere to the left of the Ford driver.",
+    "The person who eats tacos and Carol are the same person.",
+    "The snake owner and the person in the red house are the same person.",
+    "The doctor lives directly to the left of the person in the orange house.",
+    "The Volvo driver lives somewhere to the left of the parrot owner.",
+    "The person who eats curry and the Volvo driver are the same person.",
+    "The person who eats pasta lives directly to the left of the person in the blue house.",
+    "The person who eats sushi and the doctor are different people.",
+    "The cocoa drinker lives somewhere to the left of the person in the yellow house.",
+    "The artist and the person in the yellow house are the same person.",
+    "The Toyota driver and the milk drinker are the same person.",
+    "The person in the blue house and the person who enjoys gardening live next to each other.",
+    "The person in the white house and the juice drinker are the same person.",
+    "The person in the blue house lives somewhere to the left of the juice drinker.",
+    "Grace and the dog owner are the same person.",
+    "The person who enjoys hiking and the chef live next to each other.",
+    "The Toyota driver lives somewhere to the left of the artist.",
+    "The Volvo driver lives directly to the left of Grace.",
+    "The coffee drinker and the milk drinker live next to each other.",
+    "Emma lives directly to the left of Bob.",
+    "The chef lives directly to the left of the Toyota driver.",
+    "The Tesla driver and the person who eats salad are the same person.",
+    "The person who eats sushi and the juice drinker are the same person.",
+    "The horse owner lives directly to the left of the person who enjoys gardening.",
+    "The lemonade drinker and the person who eats pasta are the same person.",
+    "Bob and the teacher live next to each other.",
+    "The person in the yellow house and Alice are the same person.",
+    "The fish owner and the Tesla driver are the same person.",
+    "The pilot and the person in the purple house are the same person.",
+    "The person in the white house and the person who enjoys painting live next to each other.",
+    "The cocoa drinker lives directly to the left of the cat owner.",
+    "The person who enjoys knitting and the person in the green house are the same person.",
+    "The lemonade drinker and Emma are different people.",
+    "David and the parrot owner live next to each other.",
+    "Carol and the Mazda driver live next to each other.",
+    "The snake owner and the Honda driver live next to each other.",
+    "The tea drinker and the person who enjoys chess are the same person.",
+    "The person who enjoys cycling and Emma are the same person.",
+    "Alice lives somewhere to the left of the person who eats soup.",
+    "The farmer and the person in the white house live next to each other."
+   ],
+   "prompt": "This is a logic puzzle. There are 7 houses in a row, numbered 1 to 7 from left to right. Each house is occupied by one person. Each person has exactly one value from each of the following categories, and no two people share a value within a category:\n\n- Pet: dog, cat, parrot, rabbit, horse, fish, snake\n- Drink: tea, coffee, milk, water, juice, cocoa, lemonade\n- Food: pizza, sushi, pasta, curry, tacos, salad, soup\n- Car: Toyota, Ford, Honda, Tesla, Volvo, Mazda, Subaru\n- Job: teacher, doctor, pilot, chef, lawyer, artist, farmer\n- Colour: red, green, blue, yellow, white, purple, orange\n- Name: Alice, Bob, Carol, David, Emma, Frank, Grace\n- Hobby: chess, painting, cycling, gardening, fishing, hiking, knitting\n\n\"Directly to the left of\" means in the house numbered exactly one lower. \"Somewhere to the left of\" means in any lower-numbered house. \"Next to each other\" means in adjacent houses. \"The same person\" means one person holds both values; \"different people\" means they do not.\n\nClues:\n1. The person who enjoys painting lives somewhere to the left of the Ford driver.\n2. The person who eats tacos and Carol are the same person.\n3. The snake owner and the person in the red house are the same person.\n4. The doctor lives directly to the left of the person in the orange house.\n5. The Volvo driver lives somewhere to the left of the parrot owner.\n6. The person who eats curry and the Volvo driver are the same person.\n7. The person who eats pasta lives directly to the left of the person in the blue house.\n8. The person who eats sushi and the doctor are different people.\n9. The cocoa drinker lives somewhere to the left of the person in the yellow house.\n10. The artist and the person in the yellow house are the same person.\n11. The Toyota driver and the milk drinker are the same person.\n12. The person in the blue house and the person who enjoys gardening live next to each other.\n13. The person in the white house and the juice drinker are the same person.\n14. The person in the blue house lives somewhere to the left of the juice drinker.\n15. Grace and the dog owner are the same person.\n16. The person who enjoys hiking and the chef live next to each other.\n17. The Toyota driver lives somewhere to the left of the artist.\n18. The Volvo driver lives directly to the left of Grace.\n19. The coffee drinker and the milk drinker live next to each other.\n20. Emma lives directly to the left of Bob.\n21. The chef lives directly to the left of the Toyota driver.\n22. The Tesla driver and the person who eats salad are the same person.\n23. The person who eats sushi and the juice drinker are the same person.\n24. The horse owner lives directly to the left of the person who enjoys gardening.\n25. The lemonade drinker and the person who eats pasta are the same person.\n26. Bob and the teacher live next to each other.\n27. The person in the yellow house and Alice are the same person.\n28. The fish owner and the Tesla driver are the same person.\n29. The pilot and the person in the purple house are the same person.\n30. The person in the white house and the person who enjoys painting live next to each other.\n31. The cocoa drinker lives directly to the left of the cat owner.\n32. The person who enjoys knitting and the person in the green house are the same person.\n33. The lemonade drinker and Emma are different people.\n34. David and the parrot owner live next to each other.\n35. Carol and the Mazda driver live next to each other.\n36. The snake owner and the Honda driver live next to each other.\n37. The tea drinker and the person who enjoys chess are the same person.\n38. The person who enjoys cycling and Emma are the same person.\n39. Alice lives somewhere to the left of the person who eats soup.\n40. The farmer and the person in the white house live next to each other.\n\nThe clues have exactly one solution. Work it out, then give your final answer as a single JSON object inside a ```json code block, mapping each house number to that person's value in every category, in exactly this format:\n\n```json\n{\"1\": {\"Pet\": \"...\", \"Drink\": \"...\", \"Food\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Colour\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\"}, \"2\": {\"Pet\": \"...\", \"Drink\": \"...\", \"Food\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Colour\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\"}, \"3\": {\"Pet\": \"...\", \"Drink\": \"...\", \"Food\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Colour\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\"}, \"4\": {\"Pet\": \"...\", \"Drink\": \"...\", \"Food\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Colour\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\"}, \"5\": {\"Pet\": \"...\", \"Drink\": \"...\", \"Food\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Colour\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\"}, \"6\": {\"Pet\": \"...\", \"Drink\": \"...\", \"Food\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Colour\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\"}, \"7\": {\"Pet\": \"...\", \"Drink\": \"...\", \"Food\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Colour\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\"}}\n```",
+   "answer": {
+    "1": {
+     "Pet": "horse",
+     "Drink": "water",
+     "Food": "curry",
+     "Car": "Volvo",
+     "Job": "doctor",
+     "Colour": "green",
+     "Name": "Frank",
+     "Hobby": "knitting"
+    },
+    "2": {
+     "Pet": "dog",
+     "Drink": "lemonade",
+     "Food": "pasta",
+     "Car": "Mazda",
+     "Job": "lawyer",
+     "Colour": "orange",
+     "Name": "Grace",
+     "Hobby": "gardening"
+    },
+    "3": {
+     "Pet": "parrot",
+     "Drink": "cocoa",
+     "Food": "tacos",
+     "Car": "Subaru",
+     "Job": "chef",
+     "Colour": "blue",
+     "Name": "Carol",
+     "Hobby": "fishing"
+    },
+    "4": {
+     "Pet": "cat",
+     "Drink": "milk",
+     "Food": "pizza",
+     "Car": "Toyota",
+     "Job": "pilot",
+     "Colour": "purple",
+     "Name": "David",
+     "Hobby": "hiking"
+    },
+    "5": {
+     "Pet": "fish",
+     "Drink": "coffee",
+     "Food": "salad",
+     "Car": "Tesla",
+     "Job": "artist",
+     "Colour": "yellow",
+     "Name": "Alice",
+     "Hobby": "painting"
+    },
+    "6": {
+     "Pet": "rabbit",
+     "Drink": "juice",
+     "Food": "sushi",
+     "Car": "Honda",
+     "Job": "teacher",
+     "Colour": "white",
+     "Name": "Emma",
+     "Hobby": "cycling"
+    },
+    "7": {
+     "Pet": "snake",
+     "Drink": "tea",
+     "Food": "soup",
+     "Car": "Ford",
+     "Job": "farmer",
+     "Colour": "red",
+     "Name": "Bob",
+     "Hobby": "chess"
+    }
+   },
+   "seed": 6060020133,
+   "difficulty": 64,
+   "relational": true,
+   "clue_data": [
+    {
+     "type": "left",
+     "a": [
+      7,
+      1
+     ],
+     "b": [
+      3,
+      1
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      2,
+      4
+     ],
+     "b": [
+      6,
+      2
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      0,
+      6
+     ],
+     "b": [
+      5,
+      0
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      4,
+      1
+     ],
+     "b": [
+      5,
+      6
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      3,
+      4
+     ],
+     "b": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      2,
+      3
+     ],
+     "b": [
+      3,
+      4
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      2,
+      2
+     ],
+     "b": [
+      5,
+      2
+     ]
+    },
+    {
+     "type": "notsame",
+     "a": [
+      2,
+      1
+     ],
+     "b": [
+      4,
+      1
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      1,
+      5
+     ],
+     "b": [
+      5,
+      3
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      4,
+      5
+     ],
+     "b": [
+      5,
+      3
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      3,
+      0
+     ],
+     "b": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      5,
+      2
+     ],
+     "b": [
+      7,
+      3
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      5,
+      4
+     ],
+     "b": [
+      1,
+      4
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      5,
+      2
+     ],
+     "b": [
+      1,
+      4
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      6,
+      6
+     ],
+     "b": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      7,
+      5
+     ],
+     "b": [
+      4,
+      3
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      3,
+      0
+     ],
+     "b": [
+      4,
+      5
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      3,
+      4
+     ],
+     "b": [
+      6,
+      6
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      1,
+      1
+     ],
+     "b": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      6,
+      4
+     ],
+     "b": [
+      6,
+      1
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      4,
+      3
+     ],
+     "b": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      3,
+      3
+     ],
+     "b": [
+      2,
+      5
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      2,
+      1
+     ],
+     "b": [
+      1,
+      4
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      0,
+      4
+     ],
+     "b": [
+      7,
+      3
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      1,
+      6
+     ],
+     "b": [
+      2,
+      2
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      6,
+      1
+     ],
+     "b": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      5,
+      3
+     ],
+     "b": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      0,
+      5
+     ],
+     "b": [
+      3,
+      3
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      4,
+      2
+     ],
+     "b": [
+      5,
+      5
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      5,
+      4
+     ],
+     "b": [
+      7,
+      1
+     ]
+    },
+    {
+     "type": "leftimm",
+     "a": [
+      1,
+      5
+     ],
+     "b": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      7,
+      6
+     ],
+     "b": [
+      5,
+      1
+     ]
+    },
+    {
+     "type": "notsame",
+     "a": [
+      1,
+      6
+     ],
+     "b": [
+      6,
+      4
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      6,
+      3
+     ],
+     "b": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      6,
+      2
+     ],
+     "b": [
+      3,
+      5
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      0,
+      6
+     ],
+     "b": [
+      3,
+      2
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      1,
+      0
+     ],
+     "b": [
+      7,
+      0
+     ]
+    },
+    {
+     "type": "same",
+     "a": [
+      7,
+      2
+     ],
+     "b": [
+      6,
+      4
+     ]
+    },
+    {
+     "type": "left",
+     "a": [
+      6,
+      0
+     ],
+     "b": [
+      2,
+      6
+     ]
+    },
+    {
+     "type": "next",
+     "a": [
+      4,
+      6
+     ],
+     "b": [
+      5,
+      4
+     ]
+    }
+   ],
+   "chains": {
+    "hyps": 95,
+    "depth": 2,
+    "longest": 14,
+    "chain": 370
+   },
+   "id": "T6W-2",
+   "level": 2
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "T1-1:4242010004": {
+  "hyps": 20,
+  "depth": 1,
+  "longest": 2,
+  "chain": 39
+ },
+ "T1-2:4242010103": {
+  "hyps": 33,
+  "depth": 1,
+  "longest": 4,
+  "chain": 68
+ },
+ "T2-1:4242020001": {
+  "hyps": 67,
+  "depth": 2,
+  "longest": 14,
+  "chain": 260
+ },
+ "T2-2:4242020101": {
+  "hyps": 52,
+  "depth": 1,
+  "longest": 3,
+  "chain": 115
+ },
+ "T3-1:4242030003": {
+  "hyps": 76,
+  "depth": 1,
+  "longest": 3,
+  "chain": 153
+ },
+ "T3-2:4242030106": {
+  "hyps": 58,
+  "depth": 1,
+  "longest": 3,
+  "chain": 123
+ },
+ "T4-1:4242040016": {
+  "hyps": 69,
+  "depth": 2,
+  "longest": 12,
+  "chain": 302
+ },
+ "T4-2:4242040102": {
+  "hyps": 79,
+  "depth": 1,
+  "longest": 5,
+  "chain": 205
+ }
+}

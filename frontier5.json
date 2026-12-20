@@ -1,0 +1,802 @@
+{
+ "version": "1.0",
+ "name": "frontier5",
+ "seed": 5050,
+ "levels": [
+  [
+   7,
+   7
+  ],
+  [
+   7,
+   8
+  ]
+ ],
+ "labels": [
+  "T5",
+  "T5W"
+ ],
+ "puzzles": [
+  {
+   "houses": 7,
+   "categories": [
+    "Drink",
+    "Job",
+    "Car",
+    "Name",
+    "Hobby",
+    "Pet",
+    "Colour"
+   ],
+   "values": [
+    [
+     "tea",
+     "coffee",
+     "milk",
+     "water",
+     "juice",
+     "cocoa",
+     "lemonade"
+    ],
+    [
+     "teacher",
+     "doctor",
+     "pilot",
+     "chef",
+     "lawyer",
+     "artist",
+     "farmer"
+    ],
+    [
+     "Toyota",
+     "Ford",
+     "Honda",
+     "Tesla",
+     "Volvo",
+     "Mazda",
+     "Subaru"
+    ],
+    [
+     "Alice",
+     "Bob",
+     "Carol",
+     "David",
+     "Emma",
+     "Frank",
+     "Grace"
+    ],
+    [
+     "chess",
+     "painting",
+     "cycling",
+     "gardening",
+     "fishing",
+     "hiking",
+     "knitting"
+    ],
+    [
+     "dog",
+     "cat",
+     "parrot",
+     "rabbit",
+     "horse",
+     "fish",
+     "snake"
+    ],
+    [
+     "red",
+     "green",
+     "blue",
+     "yellow",
+     "white",
+     "purple",
+     "orange"
+    ]
+   ],
+   "clues": [
+    "The person who enjoys cycling lives directly to the left of the fish owner.",
+    "The person who enjoys chess and the person in the white house are the same person.",
+    "The parrot owner lives directly to the left of the tea drinker.",
+    "The person who enjoys cycling and Alice live next to each other.",
+    "The person in the purple house and the person in the green house live next to each other.",
+    "The person who enjoys knitting and the person in the orange house live next to each other.",
+    "David lives somewhere to the left of the Ford driver.",
+    "The chef and the cocoa drinker live next to each other.",
+    "The water drinker and the person who enjoys fishing are different people.",
+    "The person who enjoys fishing and the person in the yellow house are the same person.",
+    "The juice drinker and the pilot are the same person.",
+    "The Tesla driver and the person in the purple house are different people.",
+    "The Volvo driver and the person who enjoys painting are the same person.",
+    "The person in the green house lives directly to the left of the farmer.",
+    "The person who enjoys painting lives directly to the left of the Honda driver.",
+    "Alice lives directly to the left of the rabbit owner.",
+    "Frank and the person in the blue house live next to each other.",
+    "The coffee drinker lives directly to the left of the pilot.",
+    "Emma and the parrot owner are the same person.",
+    "The rabbit owner lives directly to the left of the person who enjoys gardening.",
+    "Alice and the person who enjoys knitting live next to each other.",
+    "Alice and the dog owner live next to each other.",
+    "The person in the orange house and the Mazda driver are the same person.",
+    "The person in the yellow house and Carol are the same person.",
+    "The Toyota driver lives directly to the left of the artist.",
+    "Emma and the milk drinker are the same person.",
+    "The horse owner lives directly to the left of the person in the white house.",
+    "The person in the orange house lives somewhere to the left of the coffee drinker.",
+    "The Mazda driver and the lawyer are the same person.",
+    "Bob and the person in the orange house are the same person.",
+    "The snake owner lives directly to the left of Grace.",
+    "The teacher lives directly to the left of David."
+   ],
+   "prompt": "This is a logic puzzle. There are 7 houses in a row, numbered 1 to 7 from left to right. Each house is occupied by one person. Each person has exactly one value from each of the following categories, and no two people share a value within a category:\n\n- Drink: tea, coffee, milk, water, juice, cocoa, lemonade\n- Job: teacher, doctor, pilot, chef, lawyer, artist, farmer\n- Car: Toyota, Ford, Honda, Tesla, Volvo, Mazda, Subaru\n- Name: Alice, Bob, Carol, David, Emma, Frank, Grace\n- Hobby: chess, painting, cycling, gardening, fishing, hiking, knitting\n- Pet: dog, cat, parrot, rabbit, horse, fish, snake\n- Colour: red, green, blue, yellow, white, purple, orange\n\n\"Directly to the left of\" means in the house numbered exactly one lower. \"Somewhere to the left of\" means in any lower-numbered house. \"Next to each other\" means in adjacent houses. \"The same person\" means one person holds both values; \"different people\" means they do not.\n\nClues:\n1. The person who enjoys cycling lives directly to the left of the fish owner.\n2. The person who enjoys chess and the person in the white house are the same person.\n3. The parrot owner lives directly to the left of the tea drinker.\n4. The person who enjoys cycling and Alice live next to each other.\n5. The person in the purple house and the person in the green house live next to each other.\n6. The person who enjoys knitting and the person in the orange house live next to each other.\n7. David lives somewhere to the left of the Ford driver.\n8. The chef and the cocoa drinker live next to each other.\n9. The water drinker and the person who enjoys fishing are different people.\n10. The person who enjoys fishing and the person in the yellow house are the same person.\n11. The juice drinker and the pilot are the same person.\n12. The Tesla driver and the person in the purple house are different people.\n13. The Volvo driver and the person who enjoys painting are the same person.\n14. The person in the green house lives directly to the left of the farmer.\n15. The person who enjoys painting lives directly to the left of the Honda driver.\n16. Alice lives directly to the left of the rabbit owner.\n17. Frank and the person in the blue house live next to each other.\n18. The coffee drinker lives directly to the left of the pilot.\n19. Emma and the parrot owner are the same person.\n20. The rabbit owner lives directly to the left of the person who enjoys gardening.\n21. Alice and the person who enjoys knitting live next to each other.\n22. Alice and the dog owner live next to each other.\n23. The person in the orange house and the Mazda driver are the same person.\n24. The person in the yellow house and Carol are the same person.\n25. The Toyota driver lives directly to the left of the artist.\n26. Emma and the milk drinker are the same person.\n27. The horse owner lives directly to the left of the person in the white house.\n28. The person in the orange house lives somewhere to the left of the coffee drinker.\n29. The Mazda driver and the lawyer are the same person.\n30. Bob and the person in the orange house are the same person.\n31. The snake owner lives directly to the left of Grace.\n32. The teacher lives directly to the left of David.\n\nThe clues have exactly one solution. Work it out, then give your final answer as a single JSON object inside a ```json code block, mapping each house number to that person's value in every category, in exactly this format:\n\n```json\n{\"1\": {\"Drink\": \"...\", \"Job\": \"...\", \"Car\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\", \"Pet\": \"...\", \"Colour\": \"...\"}, \"2\": {\"Drink\": \"...\", \"Job\": \"...\", \"Car\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\", \"Pet\": \"...\", \"Colour\": \"...\"}, \"3\": {\"Drink\": \"...\", \"Job\": \"...\", \"Car\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\", \"Pet\": \"...\", \"Colour\": \"...\"}, \"4\": {\"Drink\": \"...\", \"Job\": \"...\", \"Car\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\", \"Pet\": \"...\", \"Colour\": \"...\"}, \"5\": {\"Drink\": \"...\", \"Job\": \"...\", \"Car\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\", \"Pet\": \"...\", \"Colour\": \"...\"}, \"6\": {\"Drink\": \"...\", \"Job\": \"...\", \"Car\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\", \"Pet\": \"...\", \"Colour\": \"...\"}, \"7\": {\"Drink\": \"...\", \"Job\": \"...\", \"Car\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\", \"Pet\": \"...\", \"Colour\": \"...\"}}\n```",
+   "answer": {
+    "1": {
+     "Drink": "lemonade",
+     "Job": "doctor",
+     "Car": "Toyota",
+     "Name": "Carol",
+     "Hobby": "fishing",
+     "Pet": "horse",
+     "Colour": "yellow"
+    },
+    "2": {
+     "Drink": "milk",
+     "Job": "artist",
+     "Car": "Tesla",
+     "Name": "Emma",
+     "Hobby": "chess",
+     "Pet": "parrot",
+     "Colour": "white"
+    },
+    "3": {
+     "Drink": "tea",
+     "Job": "lawyer",
+     "Car": "Mazda",
+     "Name": "Bob",
+     "Hobby": "hiking",
+     "Pet": "snake",
+     "Colour": "orange"
+    },
+    "4": {
+     "Drink": "water",
+     "Job": "chef",
+     "Car": "Subaru",
+     "Name": "Grace",
+     "Hobby": "knitting",
+     "Pet": "dog",
+     "Colour": "purple"
+    },
+    "5": {
+     "Drink": "cocoa",
+     "Job": "teacher",
+     "Car": "Volvo",
+     "Name": "Alice",
+     "Hobby": "painting",
+     "Pet": "cat",
+     "Colour": "green"
+    },
+    "6": {
+     "Drink": "coffee",
+     "Job": "farmer",
+     "Car": "Honda",
+     "Name": "David",
+     "Hobby": "cycling",
+     "Pet": "rabbit",
+     "Colour": "blue"
+    },
+    "7": {
+     "Drink": "juice",
+     "Job": "pilot",
+     "Car": "Ford",
+     "Name": "Frank",
+     "Hobby": "gardening",
+     "Pet": "fish",
+     "Colour": "red"
+    }
+   },
+   "seed": 5050010063,
+   "difficulty": 275,
+   "relational": true,
+   "id": "T5-1",
+   "level": 1
+  },
+  {
+   "houses": 7,
+   "categories": [
+    "Drink",
+    "Hobby",
+    "Car",
+    "Pet",
+    "Colour",
+    "Job",
+    "Name"
+   ],
+   "values": [
+    [
+     "tea",
+     "coffee",
+     "milk",
+     "water",
+     "juice",
+     "cocoa",
+     "lemonade"
+    ],
+    [
+     "chess",
+     "painting",
+     "cycling",
+     "gardening",
+     "fishing",
+     "hiking",
+     "knitting"
+    ],
+    [
+     "Toyota",
+     "Ford",
+     "Honda",
+     "Tesla",
+     "Volvo",
+     "Mazda",
+     "Subaru"
+    ],
+    [
+     "dog",
+     "cat",
+     "parrot",
+     "rabbit",
+     "horse",
+     "fish",
+     "snake"
+    ],
+    [
+     "red",
+     "green",
+     "blue",
+     "yellow",
+     "white",
+     "purple",
+     "orange"
+    ],
+    [
+     "teacher",
+     "doctor",
+     "pilot",
+     "chef",
+     "lawyer",
+     "artist",
+     "farmer"
+    ],
+    [
+     "Alice",
+     "Bob",
+     "Carol",
+     "David",
+     "Emma",
+     "Frank",
+     "Grace"
+    ]
+   ],
+   "clues": [
+    "The person in the orange house and David are the same person.",
+    "The person in the green house and the lemonade drinker are the same person.",
+    "The Subaru driver and the chef live next to each other.",
+    "The fish owner and the teacher live next to each other.",
+    "The dog owner and the coffee drinker are the same person.",
+    "The rabbit owner lives somewhere to the left of the person in the white house.",
+    "The person in the purple house and the person in the orange house live next to each other.",
+    "The person who enjoys painting and the person in the green house live next to each other.",
+    "The person who enjoys chess and Bob are the same person.",
+    "The water drinker lives directly to the left of Grace.",
+    "Frank lives directly to the left of the cat owner.",
+    "The fish owner and the Honda driver are the same person.",
+    "The person who enjoys gardening lives somewhere to the left of the milk drinker.",
+    "The person who enjoys fishing and the snake owner live next to each other.",
+    "Alice lives directly to the left of the Tesla driver.",
+    "The chef and Frank are the same person.",
+    "The pilot and the person who enjoys gardening live next to each other.",
+    "The milk drinker and the cocoa drinker live next to each other.",
+    "David and the person in the white house live next to each other.",
+    "The person in the orange house lives somewhere to the left of the doctor.",
+    "The Honda driver lives directly to the left of the parrot owner.",
+    "The rabbit owner and the person in the yellow house are the same person.",
+    "The fish owner lives somewhere to the left of the Toyota driver.",
+    "The person in the yellow house and the Ford driver are the same person.",
+    "The person in the blue house and the snake owner live next to each other.",
+    "The person who enjoys cycling and the pilot live next to each other.",
+    "The person in the blue house lives somewhere to the left of the juice drinker.",
+    "The chef lives directly to the left of the artist.",
+    "The Tesla driver and the farmer are the same person.",
+    "The coffee drinker and the person who enjoys knitting live next to each other.",
+    "The coffee drinker lives somewhere to the left of the person who enjoys hiking.",
+    "The person in the purple house and the cocoa drinker are the same person.",
+    "The artist and the Volvo driver live next to each other.",
+    "Bob and the cat owner are the same person.",
+    "Carol lives directly to the left of the person in the purple house."
+   ],
+   "prompt": "This is a logic puzzle. There are 7 houses in a row, numbered 1 to 7 from left to right. Each house is occupied by one person. Each person has exactly one value from each of the following categories, and no two people share a value within a category:\n\n- Drink: tea, coffee, milk, water, juice, cocoa, lemonade\n- Hobby: chess, painting, cycling, gardening, fishing, hiking, knitting\n- Car: Toyota, Ford, Honda, Tesla, Volvo, Mazda, Subaru\n- Pet: dog, cat, parrot, rabbit, horse, fish, snake\n- Colour: red, green, blue, yellow, white, purple, orange\n- Job: teacher, doctor, pilot, chef, lawyer, artist, farmer\n- Name: Alice, Bob, Carol, David, Emma, Frank, Grace\n\n\"Directly to the left of\" means in the house numbered exactly one lower. \"Somewhere to the left of\" means in any lower-numbered house. \"Next to each other\" means in adjacent houses. \"The same person\" means one person holds both values; \"different people\" means they do not.\n\nClues:\n1. The person in the orange house and David are the same person.\n2. The person in the green house and the lemonade drinker are the same person.\n3. The Subaru driver and the chef live next to each other.\n4. The fish owner and the teacher live next to each other.\n5. The dog owner and the coffee drinker are the same person.\n6. The rabbit owner lives somewhere to the left of the person in the white house.\n7. The person in the purple house and the person in the orange house live next to each other.\n8. The person who enjoys painting and the person in the green house live next to each other.\n9. The person who enjoys chess and Bob are the same person.\n10. The water drinker lives directly to the left of Grace.\n11. Frank lives directly to the left of the cat owner.\n12. The fish owner and the Honda driver are the same person.\n13. The person who enjoys gardening lives somewhere to the left of the milk drinker.\n14. The person who enjoys fishing and the snake owner live next to each other.\n15. Alice lives directly to the left of the Tesla driver.\n16. The chef and Frank are the same person.\n17. The pilot and the person who enjoys gardening live next to each other.\n18. The milk drinker and the cocoa drinker live next to each other.\n19. David and the person in the white house live next to each other.\n20. The person in the orange house lives somewhere to the left of the doctor.\n21. The Honda driver lives directly to the left of the parrot owner.\n22. The rabbit owner and the person in the yellow house are the same person.\n23. The fish owner lives somewhere to the left of the Toyota driver.\n24. The person in the yellow house and the Ford driver are the same person.\n25. The person in the blue house and the snake owner live next to each other.\n26. The person who enjoys cycling and the pilot live next to each other.\n27. The person in the blue house lives somewhere to the left of the juice drinker.\n28. The chef lives directly to the left of the artist.\n29. The Tesla driver and the farmer are the same person.\n30. The coffee drinker and the person who enjoys knitting live next to each other.\n31. The coffee drinker lives somewhere to the left of the person who enjoys hiking.\n32. The person in the purple house and the cocoa drinker are the same person.\n33. The artist and the Volvo driver live next to each other.\n34. Bob and the cat owner are the same person.\n35. Carol lives directly to the left of the person in the purple house.\n\nThe clues have exactly one solution. Work it out, then give your final answer as a single JSON object inside a ```json code block, mapping each house number to that person's value in every category, in exactly this format:\n\n```json\n{\"1\": {\"Drink\": \"...\", \"Hobby\": \"...\", \"Car\": \"...\", \"Pet\": \"...\", \"Colour\": \"...\", \"Job\": \"...\", \"Name\": \"...\"}, \"2\": {\"Drink\": \"...\", \"Hobby\": \"...\", \"Car\": \"...\", \"Pet\": \"...\", \"Colour\": \"...\", \"Job\": \"...\", \"Name\": \"...\"}, \"3\": {\"Drink\": \"...\", \"Hobby\": \"...\", \"Car\": \"...\", \"Pet\": \"...\", \"Colour\": \"...\", \"Job\": \"...\", \"Name\": \"...\"}, \"4\": {\"Drink\": \"...\", \"Hobby\": \"...\", \"Car\": \"...\", \"Pet\": \"...\", \"Colour\": \"...\", \"Job\": \"...\", \"Name\": \"...\"}, \"5\": {\"Drink\": \"...\", \"Hobby\": \"...\", \"Car\": \"...\", \"Pet\": \"...\", \"Colour\": \"...\", \"Job\": \"...\", \"Name\": \"...\"}, \"6\": {\"Drink\": \"...\", \"Hobby\": \"...\", \"Car\": \"...\", \"Pet\": \"...\", \"Colour\": \"...\", \"Job\": \"...\", \"Name\": \"...\"}, \"7\": {\"Drink\": \"...\", \"Hobby\": \"...\", \"Car\": \"...\", \"Pet\": \"...\", \"Colour\": \"...\", \"Job\": \"...\", \"Name\": \"...\"}}\n```",
+   "answer": {
+    "1": {
+     "Drink": "tea",
+     "Hobby": "painting",
+     "Car": "Ford",
+     "Pet": "rabbit",
+     "Colour": "yellow",
+     "Job": "chef",
+     "Name": "Frank"
+    },
+    "2": {
+     "Drink": "lemonade",
+     "Hobby": "chess",
+     "Car": "Subaru",
+     "Pet": "cat",
+     "Colour": "green",
+     "Job": "artist",
+     "Name": "Bob"
+    },
+    "3": {
+     "Drink": "coffee",
+     "Hobby": "fishing",
+     "Car": "Volvo",
+     "Pet": "dog",
+     "Colour": "blue",
+     "Job": "lawyer",
+     "Name": "Alice"
+    },
+    "4": {
+     "Drink": "water",
+     "Hobby": "knitting",
+     "Car": "Tesla",
+     "Pet": "snake",
+     "Colour": "red",
+     "Job": "farmer",
+     "Name": "Carol"
+    },
+    "5": {
+     "Drink": "cocoa",
+     "Hobby": "gardening",
+     "Car": "Mazda",
+     "Pet": "horse",
+     "Colour": "purple",
+     "Job": "teacher",
+     "Name": "Grace"
+    },
+    "6": {
+     "Drink": "milk",
+     "Hobby": "hiking",
+     "Car": "Honda",
+     "Pet": "fish",
+     "Colour": "orange",
+     "Job": "pilot",
+     "Name": "David"
+    },
+    "7": {
+     "Drink": "juice",
+     "Hobby": "cycling",
+     "Car": "Toyota",
+     "Pet": "parrot",
+     "Colour": "white",
+     "Job": "doctor",
+     "Name": "Emma"
+    }
+   },
+   "seed": 5050010110,
+   "difficulty": 216,
+   "relational": true,
+   "id": "T5-2",
+   "level": 1
+  },
+  {
+   "houses": 7,
+   "categories": [
+    "Drink",
+    "Colour",
+    "Car",
+    "Job",
+    "Pet",
+    "Name",
+    "Food",
+    "Hobby"
+   ],
+   "values": [
+    [
+     "tea",
+     "coffee",
+     "milk",
+     "water",
+     "juice",
+     "cocoa",
+     "lemonade"
+    ],
+    [
+     "red",
+     "green",
+     "blue",
+     "yellow",
+     "white",
+     "purple",
+     "orange"
+    ],
+    [
+     "Toyota",
+     "Ford",
+     "Honda",
+     "Tesla",
+     "Volvo",
+     "Mazda",
+     "Subaru"
+    ],
+    [
+     "teacher",
+     "doctor",
+     "pilot",
+     "chef",
+     "lawyer",
+     "artist",
+     "farmer"
+    ],
+    [
+     "dog",
+     "cat",
+     "parrot",
+     "rabbit",
+     "horse",
+     "fish",
+     "snake"
+    ],
+    [
+     "Alice",
+     "Bob",
+     "Carol",
+     "David",
+     "Emma",
+     "Frank",
+     "Grace"
+    ],
+    [
+     "pizza",
+     "sushi",
+     "pasta",
+     "curry",
+     "tacos",
+     "salad",
+     "soup"
+    ],
+    [
+     "chess",
+     "painting",
+     "cycling",
+     "gardening",
+     "fishing",
+     "hiking",
+     "knitting"
+    ]
+   ],
+   "clues": [
+    "Carol and the person in the orange house are different people.",
+    "The Honda driver and the Subaru driver live next to each other.",
+    "The person who eats sushi lives directly to the left of the parrot owner.",
+    "The person who enjoys chess and the parrot owner are the same person.",
+    "The horse owner and the Tesla driver live next to each other.",
+    "The person in the blue house lives directly to the left of the parrot owner.",
+    "The Mazda driver lives somewhere to the left of David.",
+    "The lemonade drinker and Alice are the same person.",
+    "The lemonade drinker and the person who eats sushi are the same person.",
+    "The person who enjoys fishing and the person who enjoys knitting live next to each other.",
+    "The rabbit owner lives directly to the left of the Tesla driver.",
+    "The person who eats pasta and Grace live next to each other.",
+    "The Ford driver and the person who enjoys hiking are the same person.",
+    "The doctor lives somewhere to the left of the cat owner.",
+    "The Volvo driver lives directly to the left of the fish owner.",
+    "The person who eats curry lives directly to the left of the person in the orange house.",
+    "The parrot owner lives somewhere to the left of the chef.",
+    "The person in the green house and the lawyer live next to each other.",
+    "The cocoa drinker and the cat owner are the same person.",
+    "The person in the green house and the person in the white house live next to each other.",
+    "The lawyer and the tea drinker are the same person.",
+    "The water drinker and the horse owner live next to each other.",
+    "The Toyota driver and the person who eats sushi are the same person.",
+    "The dog owner and the Mazda driver are the same person.",
+    "The teacher and the lawyer live next to each other.",
+    "The person in the red house and the person who eats salad live next to each other.",
+    "Emma and the Subaru driver are the same person.",
+    "The fish owner and the person in the purple house live next to each other.",
+    "The Volvo driver and the Mazda driver live next to each other.",
+    "The person who eats pizza lives somewhere to the left of the doctor.",
+    "The parrot owner and the pilot are the same person.",
+    "The lawyer and Grace are the same person.",
+    "The person who eats soup and Emma are the same person.",
+    "The coffee drinker lives directly to the left of the artist.",
+    "Carol and the person who enjoys knitting are the same person.",
+    "The Tesla driver and Bob are different people.",
+    "The parrot owner and the farmer live next to each other.",
+    "The teacher and the person who enjoys cycling live next to each other.",
+    "The milk drinker and the Subaru driver are the same person.",
+    "The pilot lives somewhere to the left of Frank.",
+    "The person who enjoys painting and the cat owner are the same person."
+   ],
+   "prompt": "This is a logic puzzle. There are 7 houses in a row, numbered 1 to 7 from left to right. Each house is occupied by one person. Each person has exactly one value from each of the following categories, and no two people share a value within a category:\n\n- Drink: tea, coffee, milk, water, juice, cocoa, lemonade\n- Colour: red, green, blue, yellow, white, purple, orange\n- Car: Toyota, Ford, Honda, Tesla, Volvo, Mazda, Subaru\n- Job: teacher, doctor, pilot, chef, lawyer, artist, farmer\n- Pet: dog, cat, parrot, rabbit, horse, fish, snake\n- Name: Alice, Bob, Carol, David, Emma, Frank, Grace\n- Food: pizza, sushi, pasta, curry, tacos, salad, soup\n- Hobby: chess, painting, cycling, gardening, fishing, hiking, knitting\n\n\"Directly to the left of\" means in the house numbered exactly one lower. \"Somewhere to the left of\" means in any lower-numbered house. \"Next to each other\" means in adjacent houses. \"The same person\" means one person holds both values; \"different people\" means they do not.\n\nClues:\n1. Carol and the person in the orange house are different people.\n2. The Honda driver and the Subaru driver live next to each other.\n3. The person who eats sushi lives directly to the left of the parrot owner.\n4. The person who enjoys chess and the parrot owner are the same person.\n5. The horse owner and the Tesla driver live next to each other.\n6. The person in the blue house lives directly to the left of the parrot owner.\n7. The Mazda driver lives somewhere to the left of David.\n8. The lemonade drinker and Alice are the same person.\n9. The lemonade drinker and the person who eats sushi are the same person.\n10. The person who enjoys fishing and the person who enjoys knitting live next to each other.\n11. The rabbit owner lives directly to the left of the Tesla driver.\n12. The person who eats pasta and Grace live next to each other.\n13. The Ford driver and the person who enjoys hiking are the same person.\n14. The doctor lives somewhere to the left of the cat owner.\n15. The Volvo driver lives directly to the left of the fish owner.\n16. The person who eats curry lives directly to the left of the person in the orange house.\n17. The parrot owner lives somewhere to the left of the chef.\n18. The person in the green house and the lawyer live next to each other.\n19. The cocoa drinker and the cat owner are the same person.\n20. The person in the green house and the person in the white house live next to each other.\n21. The lawyer and the tea drinker are the same person.\n22. The water drinker and the horse owner live next to each other.\n23. The Toyota driver and the person who eats sushi are the same person.\n24. The dog owner and the Mazda driver are the same person.\n25. The teacher and the lawyer live next to each other.\n26. The person in the red house and the person who eats salad live next to each other.\n27. Emma and the Subaru driver are the same person.\n28. The fish owner and the person in the purple house live next to each other.\n29. The Volvo driver and the Mazda driver live next to each other.\n30. The person who eats pizza lives somewhere to the left of the doctor.\n31. The parrot owner and the pilot are the same person.\n32. The lawyer and Grace are the same person.\n33. The person who eats soup and Emma are the same person.\n34. The coffee drinker lives directly to the left of the artist.\n35. Carol and the person who enjoys knitting are the same person.\n36. The Tesla driver and Bob are different people.\n37. The parrot owner and the farmer live next to each other.\n38. The teacher and the person who enjoys cycling live next to each other.\n39. The milk drinker and the Subaru driver are the same person.\n40. The pilot lives somewhere to the left of Frank.\n41. The person who enjoys painting and the cat owner are the same person.\n\nThe clues have exactly one solution. Work it out, then give your final answer as a single JSON object inside a ```json code block, mapping each house number to that person's value in every category, in exactly this format:\n\n```json\n{\"1\": {\"Drink\": \"...\", \"Colour\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Pet\": \"...\", \"Name\": \"...\", \"Food\": \"...\", \"Hobby\": \"...\"}, \"2\": {\"Drink\": \"...\", \"Colour\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Pet\": \"...\", \"Name\": \"...\", \"Food\": \"...\", \"Hobby\": \"...\"}, \"3\": {\"Drink\": \"...\", \"Colour\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Pet\": \"...\", \"Name\": \"...\", \"Food\": \"...\", \"Hobby\": \"...\"}, \"4\": {\"Drink\": \"...\", \"Colour\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Pet\": \"...\", \"Name\": \"...\", \"Food\": \"...\", \"Hobby\": \"...\"}, \"5\": {\"Drink\": \"...\", \"Colour\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Pet\": \"...\", \"Name\": \"...\", \"Food\": \"...\", \"Hobby\": \"...\"}, \"6\": {\"Drink\": \"...\", \"Colour\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Pet\": \"...\", \"Name\": \"...\", \"Food\": \"...\", \"Hobby\": \"...\"}, \"7\": {\"Drink\": \"...\", \"Colour\": \"...\", \"Car\": \"...\", \"Job\": \"...\", \"Pet\": \"...\", \"Name\": \"...\", \"Food\": \"...\", \"Hobby\": \"...\"}}\n```",
+   "answer": {
+    "1": {
+     "Drink": "juice",
+     "Colour": "green",
+     "Car": "Ford",
+     "Job": "teacher",
+     "Pet": "snake",
+     "Name": "Bob",
+     "Food": "pasta",
+     "Hobby": "hiking"
+    },
+    "2": {
+     "Drink": "tea",
+     "Colour": "white",
+     "Car": "Mazda",
+     "Job": "lawyer",
+     "Pet": "dog",
+     "Name": "Grace",
+     "Food": "pizza",
+     "Hobby": "cycling"
+    },
+    "3": {
+     "Drink": "coffee",
+     "Colour": "purple",
+     "Car": "Volvo",
+     "Job": "doctor",
+     "Pet": "rabbit",
+     "Name": "Carol",
+     "Food": "curry",
+     "Hobby": "knitting"
+    },
+    "4": {
+     "Drink": "water",
+     "Colour": "orange",
+     "Car": "Tesla",
+     "Job": "artist",
+     "Pet": "fish",
+     "Name": "David",
+     "Food": "tacos",
+     "Hobby": "fishing"
+    },
+    "5": {
+     "Drink": "lemonade",
+     "Colour": "blue",
+     "Car": "Toyota",
+     "Job": "farmer",
+     "Pet": "horse",
+     "Name": "Alice",
+     "Food": "sushi",
+     "Hobby": "gardening"
+    },
+    "6": {
+     "Drink": "milk",
+     "Colour": "red",
+     "Car": "Subaru",
+     "Job": "pilot",
+     "Pet": "parrot",
+     "Name": "Emma",
+     "Food": "soup",
+     "Hobby": "chess"
+    },
+    "7": {
+     "Drink": "cocoa",
+     "Colour": "yellow",
+     "Car": "Honda",
+     "Job": "chef",
+     "Pet": "cat",
+     "Name": "Frank",
+     "Food": "salad",
+     "Hobby": "painting"
+    }
+   },
+   "seed": 5050020006,
+   "difficulty": 105,
+   "relational": true,
+   "id": "T5W-1",
+   "level": 2
+  },
+  {
+   "houses": 7,
+   "categories": [
+    "Pet",
+    "Food",
+    "Colour",
+    "Drink",
+    "Name",
+    "Hobby",
+    "Job",
+    "Car"
+   ],
+   "values": [
+    [
+     "dog",
+     "cat",
+     "parrot",
+     "rabbit",
+     "horse",
+     "fish",
+     "snake"
+    ],
+    [
+     "pizza",
+     "sushi",
+     "pasta",
+     "curry",
+     "tacos",
+     "salad",
+     "soup"
+    ],
+    [
+     "red",
+     "green",
+     "blue",
+     "yellow",
+     "white",
+     "purple",
+     "orange"
+    ],
+    [
+     "tea",
+     "coffee",
+     "milk",
+     "water",
+     "juice",
+     "cocoa",
+     "lemonade"
+    ],
+    [
+     "Alice",
+     "Bob",
+     "Carol",
+     "David",
+     "Emma",
+     "Frank",
+     "Grace"
+    ],
+    [
+     "chess",
+     "painting",
+     "cycling",
+     "gardening",
+     "fishing",
+     "hiking",
+     "knitting"
+    ],
+    [
+     "teacher",
+     "doctor",
+     "pilot",
+     "chef",
+     "lawyer",
+     "artist",
+     "farmer"
+    ],
+    [
+     "Toyota",
+     "Ford",
+     "Honda",
+     "Tesla",
+     "Volvo",
+     "Mazda",
+     "Subaru"
+    ]
+   ],
+   "clues": [
+    "The doctor and the person who enjoys knitting are different people.",
+    "The dog owner and the Honda driver live next to each other.",
+    "The person who enjoys fishing and the Volvo driver are the same person.",
+    "The juice drinker and the lawyer live next to each other.",
+    "The Subaru driver lives directly to the left of the person who enjoys gardening.",
+    "Grace lives somewhere to the left of the dog owner.",
+    "The person who enjoys hiking and the person who eats pasta live next to each other.",
+    "The lemonade drinker and the juice drinker live next to each other.",
+    "The Honda driver and the water drinker are the same person.",
+    "The person in the yellow house lives directly to the left of the Mazda driver.",
+    "The person who eats soup and the snake owner are the same person.",
+    "The lawyer lives directly to the left of the water drinker.",
+    "The person who eats soup lives directly to the left of Frank.",
+    "The person who eats pizza and David are the same person.",
+    "The person who eats pizza and the pilot are the same person.",
+    "The parrot owner and the water drinker are the same person.",
+    "The artist and the rabbit owner live next to each other.",
+    "The coffee drinker and the person who eats curry are the same person.",
+    "The person in the orange house lives directly to the left of Alice.",
+    "The person in the green house lives directly to the left of the person who enjoys knitting.",
+    "The Ford driver and the Tesla driver live next to each other.",
+    "The person in the white house and Carol are different people.",
+    "The person in the yellow house lives directly to the left of the person who eats salad.",
+    "The person who enjoys painting lives somewhere to the left of the person who enjoys gardening.",
+    "The person who enjoys knitting and the cocoa drinker are different people.",
+    "The person in the purple house lives directly to the left of the water drinker.",
+    "The milk drinker lives directly to the left of the cat owner.",
+    "The person who enjoys painting lives directly to the left of the coffee drinker.",
+    "The person who enjoys cycling lives directly to the left of the Honda driver.",
+    "Emma and the person who enjoys painting are the same person.",
+    "The person who eats tacos lives somewhere to the left of the coffee drinker.",
+    "The person in the red house lives directly to the left of the tea drinker.",
+    "The person who enjoys cycling and the chef live next to each other.",
+    "The doctor lives directly to the left of the person who enjoys hiking.",
+    "The Subaru driver and the teacher live next to each other.",
+    "The cat owner lives directly to the left of the person who eats tacos.",
+    "The Ford driver and the cocoa drinker live next to each other.",
+    "The person in the white house and the person who enjoys knitting are the same person.",
+    "The horse owner and Alice are the same person."
+   ],
+   "prompt": "This is a logic puzzle. There are 7 houses in a row, numbered 1 to 7 from left to right. Each house is occupied by one person. Each person has exactly one value from each of the following categories, and no two people share a value within a category:\n\n- Pet: dog, cat, parrot, rabbit, horse, fish, snake\n- Food: pizza, sushi, pasta, curry, tacos, salad, soup\n- Colour: red, green, blue, yellow, white, purple, orange\n- Drink: tea, coffee, milk, water, juice, cocoa, lemonade\n- Name: Alice, Bob, Carol, David, Emma, Frank, Grace\n- Hobby: chess, painting, cycling, gardening, fishing, hiking, knitting\n- Job: teacher, doctor, pilot, chef, lawyer, artist, farmer\n- Car: Toyota, Ford, Honda, Tesla, Volvo, Mazda, Subaru\n\n\"Directly to the left of\" means in the house numbered exactly one lower. \"Somewhere to the left of\" means in any lower-numbered house. \"Next to each other\" means in adjacent houses. \"The same person\" means one person holds both values; \"different people\" means they do not.\n\nClues:\n1. The doctor and the person who enjoys knitting are different people.\n2. The dog owner and the Honda driver live next to each other.\n3. The person who enjoys fishing and the Volvo driver are the same person.\n4. The juice drinker and the lawyer live next to each other.\n5. The Subaru driver lives directly to the left of the person who enjoys gardening.\n6. Grace lives somewhere to the left of the dog owner.\n7. The person who enjoys hiking and the person who eats pasta live next to each other.\n8. The lemonade drinker and the juice drinker live next to each other.\n9. The Honda driver and the water drinker are the same person.\n10. The person in the yellow house lives directly to the left of the Mazda driver.\n11. The person who eats soup and the snake owner are the same person.\n12. The lawyer lives directly to the left of the water drinker.\n13. The person who eats soup lives directly to the left of Frank.\n14. The person who eats pizza and David are the same person.\n15. The person who eats pizza and the pilot are the same person.\n16. The parrot owner and the water drinker are the same person.\n17. The artist and the rabbit owner live next to each other.\n18. The coffee drinker and the person who eats curry are the same person.\n19. The person in the orange house lives directly to the left of Alice.\n20. The person in the green house lives directly to the left of the person who enjoys knitting.\n21. The Ford driver and the Tesla driver live next to each other.\n22. The person in the white house and Carol are different people.\n23. The person in the yellow house lives directly to the left of the person who eats salad.\n24. The person who enjoys painting lives somewhere to the left of the person who enjoys gardening.\n25. The person who enjoys knitting and the cocoa drinker are different people.\n26. The person in the purple house lives directly to the left of the water drinker.\n27. The milk drinker lives directly to the left of the cat owner.\n28. The person who enjoys painting lives directly to the left of the coffee drinker.\n29. The person who enjoys cycling lives directly to the left of the Honda driver.\n30. Emma and the person who enjoys painting are the same person.\n31. The person who eats tacos lives somewhere to the left of the coffee drinker.\n32. The person in the red house lives directly to the left of the tea drinker.\n33. The person who enjoys cycling and the chef live next to each other.\n34. The doctor lives directly to the left of the person who enjoys hiking.\n35. The Subaru driver and the teacher live next to each other.\n36. The cat owner lives directly to the left of the person who eats tacos.\n37. The Ford driver and the cocoa drinker live next to each other.\n38. The person in the white house and the person who enjoys knitting are the same person.\n39. The horse owner and Alice are the same person.\n\nThe clues have exactly one solution. Work it out, then give your final answer as a single JSON object inside a ```json code block, mapping each house number to that person's value in every category, in exactly this format:\n\n```json\n{\"1\": {\"Pet\": \"...\", \"Food\": \"...\", \"Colour\": \"...\", \"Drink\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\", \"Job\": \"...\", \"Car\": \"...\"}, \"2\": {\"Pet\": \"...\", \"Food\": \"...\", \"Colour\": \"...\", \"Drink\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\", \"Job\": \"...\", \"Car\": \"...\"}, \"3\": {\"Pet\": \"...\", \"Food\": \"...\", \"Colour\": \"...\", \"Drink\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\", \"Job\": \"...\", \"Car\": \"...\"}, \"4\": {\"Pet\": \"...\", \"Food\": \"...\", \"Colour\": \"...\", \"Drink\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\", \"Job\": \"...\", \"Car\": \"...\"}, \"5\": {\"Pet\": \"...\", \"Food\": \"...\", \"Colour\": \"...\", \"Drink\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\", \"Job\": \"...\", \"Car\": \"...\"}, \"6\": {\"Pet\": \"...\", \"Food\": \"...\", \"Colour\": \"...\", \"Drink\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\", \"Job\": \"...\", \"Car\": \"...\"}, \"7\": {\"Pet\": \"...\", \"Food\": \"...\", \"Colour\": \"...\", \"Drink\": \"...\", \"Name\": \"...\", \"Hobby\": \"...\", \"Job\": \"...\", \"Car\": \"...\"}}\n```",
+   "answer": {
+    "1": {
+     "Pet": "snake",
+     "Food": "soup",
+     "Colour": "yellow",
+     "Drink": "milk",
+     "Name": "Grace",
+     "Hobby": "fishing",
+     "Job": "farmer",
+     "Car": "Volvo"
+    },
+    "2": {
+     "Pet": "cat",
+     "Food": "salad",
+     "Colour": "orange",
+     "Drink": "juice",
+     "Name": "Frank",
+     "Hobby": "chess",
+     "Job": "chef",
+     "Car": "Mazda"
+    },
+    "3": {
+     "Pet": "horse",
+     "Food": "tacos",
+     "Colour": "purple",
+     "Drink": "lemonade",
+     "Name": "Alice",
+     "Hobby": "cycling",
+     "Job": "lawyer",
+     "Car": "Toyota"
+    },
+    "4": {
+     "Pet": "parrot",
+     "Food": "sushi",
+     "Colour": "green",
+     "Drink": "water",
+     "Name": "Emma",
+     "Hobby": "painting",
+     "Job": "teacher",
+     "Car": "Honda"
+    },
+    "5": {
+     "Pet": "dog",
+     "Food": "curry",
+     "Colour": "white",
+     "Drink": "coffee",
+     "Name": "Bob",
+     "Hobby": "knitting",
+     "Job": "artist",
+     "Car": "Subaru"
+    },
+    "6": {
+     "Pet": "rabbit",
+     "Food": "pasta",
+     "Colour": "red",
+     "Drink": "cocoa",
+     "Name": "Carol",
+     "Hobby": "gardening",
+     "Job": "doctor",
+     "Car": "Tesla"
+    },
+    "7": {
+     "Pet": "fish",
+     "Food": "pizza",
+     "Colour": "blue",
+     "Drink": "tea",
+     "Name": "David",
+     "Hobby": "hiking",
+     "Job": "pilot",
+     "Car": "Ford"
+    }
+   },
+   "seed": 5050021,
+   "difficulty": 111,
+   "relational": true,
+   "id": "T5W-2",
+   "level": 2
+  }
+ ]
+}

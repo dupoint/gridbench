@@ -1,0 +1,20 @@
+{
+ "id": "T1-1",
+ "level": 1,
+ "cells": 36,
+ "correct": 36,
+ "accuracy": 1.0,
+ "solved": true,
+ "parsed": true,
+ "clues": 24,
+ "clues_ok": 24,
+ "progress": 1.0,
+ "seconds": 87.7,
+ "completion_tokens": 11005,
+ "reasoning_tokens": 10740,
+ "prompt_tokens": 874,
+ "finish_reason": "stop",
+ "answer_source": "content",
+ "content": "```json\n{\"1\": {\"Colour\": \"orange\", \"Hobby\": \"gardening\", \"Car\": \"Honda\", \"Pet\": \"parrot\", \"Job\": \"lawyer\", \"Drink\": \"lemonade\"}, \"2\": {\"Colour\": \"purple\", \"Hobby\": \"chess\", \"Car\": \"Mazda\", \"Pet\": \"horse\", \"Job\": \"artist\", \"Drink\": \"cocoa\"}, \"3\": {\"Colour\": \"red\", \"Hobby\": \"fishing\", \"Car\": \"Volvo\", \"Pet\": \"cat\", \"Job\": \"teacher\", \"Drink\": \"juice\"}, \"4\": {\"Colour\": \"yellow\", \"Hobby\": \"knitting\", \"Car\": \"Tesla\", \"Pet\": \"fish\", \"Job\": \"pilot\", \"Drink\": \"coffee\"}, \"5\": {\"Colour\": \"blue\", \"Hobby\": \"painting\", \"Car\": \"Subaru\", \"Pet\": \"dog\", \"Job\": \"chef\", \"Drink\": \"water\"}, \"6\": {\"Colour\": \"white\", \"Hobby\": \"hiking\", \"Car\": \"Ford\", \"Pet\": \"rabbit\", \"Job\": \"farmer\", \"Drink\": \"tea\"}}\n```",
+ "reasoning": ""
+}
