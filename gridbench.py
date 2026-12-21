@@ -1090,7 +1090,8 @@ def run_one(args, api_key, puzzle, outdir):
     path = outdir / f"{puzzle['id']}.json"
     if path.exists() and not args.force:
         old = json.loads(path.read_text())
-        if not old.get("error"):          # failed requests are retried, never reused
+        if not old.get("error") and not (old.get("finish_reason") == "error" and not old.get("parsed")):
+            # failed requests (including replies the provider broke off) are retried, never reused
             return old, True
     t0 = time.time()
     rec = {"id": puzzle["id"], "level": puzzle["level"]}
@@ -1123,6 +1124,9 @@ def run_one(args, api_key, puzzle, outdir):
             "content": content,
             "reasoning": reasoning,
         })
+        if choice.get("finish_reason") == "error" and answer is None:
+            # the provider's stream broke off before an answer: a failed request, retried on the next run
+            rec["error"] = "provider stopped the reply with finish_reason 'error' before any answer"
     except Exception as e:  # noqa: BLE001
         rec.update(grade(puzzle, None))
         rec.update({"seconds": round(time.time() - t0, 1), "error": str(e)})

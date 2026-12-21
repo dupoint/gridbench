@@ -20,6 +20,7 @@ The Reasoning Index v1 over 16 puzzles (frontier, T5 and T6), **with every model
 |---|---|---|---|---|---|
 | Claude Opus 5.5 | cloud (OpenRouter) | **418.8** | 15/16 | 454.8 (128K) | 16/16 |
 | DeepSeek V4.1 Flash 1214, EXL3 2.9 bpw | local, 4× RTX 3090/3090 Ti | **344.1** | 15/16 | 363.6 (192K) | 15/16 |
+| Mistral 5 Flash | cloud (OpenRouter) | **325.5** | 13/16 | 389.1 (192K) | 15/16 |
 | Gemini 4 Neon | cloud (OpenRouter) | **278.0** | 13/16 | 278.0 (64K) | 13/16 |
 | Gemini 4 Hydrogen | cloud (OpenRouter) | **205.8** | 12/16 | 205.8 (64K) | 12/16 |
 | Gemini 3.8 Flash | cloud (OpenRouter) | **204.7** | 8/16 | 204.7 (64K) | 8/16 |
@@ -32,7 +33,7 @@ Read the caveats in [RESULTS.md](RESULTS.md) before quoting these: one seed per 
 
 ### Thinking budget matters, most of all for small models
 
-With their full budgets, the top two barely change: DeepSeek solved all 15 of its puzzles within 64K. The smaller local models gain 38 to 57% over their 64K score. They can solve the hard puzzles, they just need room to think: Qwen3.8-Flash-Next moves past Gemini 4 Neon, Muse Glimmer 1.5 past both Gemini 4 Hydrogen and Gemini 3.8 Flash, and Qwen4 past GPT-6 Luna.
+With their full budgets, the top two barely change: DeepSeek solved all 15 of its puzzles within 64K. The smaller local models gain 38 to 57% over their 64K score. They can solve the hard puzzles, they just need room to think: Qwen3.8-Flash-Next moves past Gemini 4 Neon, Muse Glimmer 1.5 past both Gemini 4 Hydrogen and Gemini 3.8 Flash, and Qwen4 past GPT-6 Luna. Mistral 5 Flash, whose provider allows 192K, gains 20% and moves past DeepSeek into second place.
 
 ![What a bigger budget adds](docs/budget.png)
 

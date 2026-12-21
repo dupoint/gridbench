@@ -19,6 +19,7 @@ plt.rcParams["hatch.linewidth"] = 0.8
 MODELS = [
     ("Claude Opus 5.5", "cloud", (418.8, 15), (454.8, 16), "128K", False),
     ("DeepSeek V4.1 Flash 1214", "local", (344.1, 15), (363.6, 15), "192K", True),
+    ("Mistral 5 Flash", "cloud", (325.5, 13), (389.1, 15), "192K", False),
     ("Gemini 4 Neon", "cloud", (278.0, 13), (278.0, 13), "64K", False),
     ("Gemini 4 Hydrogen", "cloud", (205.8, 12), (205.8, 12), "64K", False),
     ("Gemini 3.8 Flash", "cloud", (204.7, 8), (204.7, 8), "64K", False),
@@ -92,7 +93,7 @@ fig, ax, rx, ry = frame(
     "The same 16 puzzles. Solid: every model at 64K output tokens. Shaded: the extra each model scored with its full budget.",
     [Patch(color=LOCAL, label="Local, at 64K"), Patch(color=CLOUD, label="Cloud, at 64K"),
      Patch(facecolor="#e8e8e8", edgecolor="#9a9a9a", hatch="////", lw=0, label="Extra with a bigger budget")],
-    "Extended budgets: 192K for local models and GPT-6, 128K for Claude. Gemini remained limited to 64K (Google's own limit).",
+    "Extended budgets: 192K for local models, Mistral and GPT-6, 128K for Claude. Gemini remained limited to 64K (Google's own limit).",
     len(rows), xmax=620)
 for i, (name, setup, (v64, s64), (vf, sf), budget, local) in enumerate(rows):
     c, t = (LOCAL, LOCAL_T) if local else (CLOUD, CLOUD_T)

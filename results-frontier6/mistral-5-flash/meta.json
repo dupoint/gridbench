@@ -1,0 +1,23 @@
+{
+ "puzzles": "frontier6.json",
+ "results": "results-frontier6",
+ "cmd": "run",
+ "name": "mistralai-mistral-5-flash",
+ "base_url": "https://openrouter.ai/api/v1",
+ "model": "mistralai/mistral-5-flash",
+ "api_key_env": "OPENROUTER_KEY",
+ "max_tokens": 196608,
+ "max_tokens_field": "max_tokens",
+ "temperature": null,
+ "reasoning_effort": null,
+ "extra": "{\"reasoning\":{\"effort\":\"xhigh\"}}",
+ "timeout": 3600,
+ "retries": 2,
+ "parallel": 1,
+ "only": "T6-1",
+ "stop_after": 0,
+ "force": true,
+ "puzzle_set_seed": 6060,
+ "gridbench_version": "1.4",
+ "started": "2026-12-21 12:43:52"
+}
