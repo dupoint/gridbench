@@ -43,7 +43,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "1.4"
+VERSION = "1.4.1"
 
 # --------------------------------------------------------------------------
 # Puzzle vocabulary
@@ -332,13 +332,15 @@ def chain_stats(n, m, clues, timeout=None, max_depth=3):
 
 
 def puzzle_clue_data(p):
-    """the structured clues of a puzzle: stored since gridbench 1.1, rebuilt from the seed before"""
+    """the structured clues of a puzzle: stored since gridbench 1.1, rebuilt from the seed before
+    (and kept on the puzzle: rebuilding takes up to seconds, and every graded reply asks for them)"""
     if p.get("clue_data"):
         return p["clue_data"]
     q = generate_puzzle(p["houses"], len(p["categories"]), p["seed"], relational=p.get("relational", False))
     if q["clues"] != p["clues"]:
         raise ValueError(f"{p['id']}: cannot rebuild its clues from seed {p['seed']}")
-    return q["clue_data"]
+    p["clue_data"] = q["clue_data"]
+    return p["clue_data"]
 
 
 # --------------------------------------------------------------------------
@@ -603,9 +605,9 @@ INDEX_EFF_POWER = 0.25          # 2x fewer tokens than the reference: x1.19; 2x 
 INDEX_PARTIAL = 0.5             # an unsolved puzzle earns up to this share of its points, by its progress
 
 
-def _chains_cached(data, path, jobs):
+def _chains_cached(data, path, jobs, timeout=3600):
     """chain measures for every puzzle of a set: stored in the file, else worked out once and kept in
-    <set>.chains.json beside it"""
+    <set>.chains.json beside it (None, and not kept, for a puzzle that takes longer than timeout s)"""
     cache_f = Path(path).with_suffix(".chains.json")
     cache = json.loads(cache_f.read_text()) if cache_f.exists() else {}
     out, todo = {}, []
@@ -619,7 +621,7 @@ def _chains_cached(data, path, jobs):
             todo.append(p)
     if todo:
         print(f"  working out the chain measures of {len(todo)} puzzles in {path} (once) ...", flush=True)
-        tasks = [(p, 3600) for p in todo]
+        tasks = [(p, timeout) for p in todo]
         if jobs > 1 and len(todo) > 1:
             import multiprocessing as mp
             with mp.Pool(min(jobs, len(todo))) as pool:
@@ -628,7 +630,8 @@ def _chains_cached(data, path, jobs):
             got = dict(map(_analyse_one, tasks))
         for p in todo:
             out[p["id"]] = got[p["id"]]
-            cache[f"{p['id']}:{p['seed']}"] = got[p["id"]]
+            if got[p["id"]]:
+                cache[f"{p['id']}:{p['seed']}"] = got[p["id"]]
         cache_f.write_text(json.dumps(cache, indent=1))
     return out
 
@@ -762,19 +765,7 @@ def cmd_analyse(args):
     """each puzzle's chain measures, beside the tokens and accuracy of the runs named"""
     data = load_puzzles(args.puzzles)
     puzzles = data["puzzles"]
-    stats = {}
-    todo = [p for p in puzzles if not p.get("chains")]
-    for p in puzzles:
-        if p.get("chains"):
-            stats[p["id"]] = p["chains"]
-    if todo:
-        tasks = [(p, args.analyse_timeout) for p in todo]
-        if args.jobs > 1 and len(todo) > 1:
-            import multiprocessing as mp
-            with mp.Pool(min(args.jobs, len(todo))) as pool:
-                stats.update(dict(pool.map(_analyse_one, tasks)))
-        else:
-            stats.update(dict(map(_analyse_one, tasks)))
+    stats = _chains_cached(data, args.puzzles, args.jobs, args.analyse_timeout)
     runs = args.run or []
     recs = {}
     for r in runs:
@@ -886,9 +877,10 @@ def extract_answer(text):
         except json.JSONDecodeError:
             pass
     dec = json.JSONDecoder()
-    for pos in reversed([i for i, ch in enumerate(text) if ch == "{"]):
+    # (a JSON object with anything in it starts {" - skipping every other brace matters in a long reasoning)
+    for pos in reversed([mt.start() for mt in re.finditer(r'\{(?=\s*")', text)]):
         try:
-            obj, _ = dec.raw_decode(text[pos:])
+            obj, _ = dec.raw_decode(text, pos)
             d = _house_dict(obj)
             if d:
                 return d

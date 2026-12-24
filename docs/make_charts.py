@@ -19,7 +19,9 @@ plt.rcParams["hatch.linewidth"] = 0.8
 MODELS = [
     ("Claude Opus 5.5", "cloud", (418.8, 15), (454.8, 16), "128K", False),
     ("DeepSeek V4.1 Flash 1214", "local", (344.1, 15), (363.6, 15), "192K", True),
+    ("Mistral 5 Nano", "local", (360.7, 15), (403.6, 16), "192K", True),
     ("Mistral 5 Flash", "cloud", (325.5, 13), (389.1, 15), "192K", False),
+    ("Mistral 5 Nano", "cloud", (271.0, 13), (335.1, 15), "192K", False),
     ("Gemini 4 Neon", "cloud", (278.0, 13), (278.0, 13), "64K", False),
     ("Gemini 4 Hydrogen", "cloud", (205.8, 12), (205.8, 12), "64K", False),
     ("Gemini 3.8 Flash", "cloud", (204.7, 8), (204.7, 8), "64K", False),
@@ -28,7 +30,9 @@ MODELS = [
     ("Muse Glimmer 1.5 30B", "local", (166.4, 11), (229.0, 13), "192K", True),
     ("Qwen4 35B", "local", (122.2, 6), (191.4, 10), "192K", True),
 ]
-W, H, DPI, XMAX, BH, R_PX = 1200, 1200, 200, 500, 0.46, 7
+W, DPI, XMAX, BH, R_PX = 1200, 200, 500, 0.46, 7
+TOP_PX, BOTTOM_PX, ROW_PX = 225, 150, 88
+H = TOP_PX + BOTTOM_PX + ROW_PX * len(MODELS)
 
 
 def bar_path(x0, x1, y0, h, rx, ry, round_end):
@@ -46,18 +50,18 @@ def bar_path(x0, x1, y0, h, rx, ry, round_end):
 
 def frame(title, subtitle, legend, footnote, n, xmax=XMAX):
     fig = plt.figure(figsize=(W / DPI, H / DPI), dpi=DPI, facecolor="white")
-    ax = fig.add_axes([0.335, 0.12, 0.6 if xmax == XMAX else 0.56, 0.70])
+    ax = fig.add_axes([0.335, BOTTOM_PX / H, 0.6 if xmax == XMAX else 0.56, ROW_PX * n / H])
     ax.set_xlim(0, xmax); ax.set_ylim(n - 0.5, -0.5)
     ax.set_yticks([]); ax.set_xticks(range(0, XMAX + 1, 100))
     ax.tick_params(axis="x", colors=TEXT2, labelsize=6.5, length=0)
     ax.grid(axis="x", color=GRID, lw=0.6, zorder=0)
     for s in ax.spines.values():
         s.set_visible(False)
-    fig.text(0.04, 0.95, title, fontsize=12.5, fontweight="bold", color=TEXT, ha="left")
-    fig.text(0.04, 0.915, subtitle, fontsize=6.6, color=TEXT2, ha="left")
-    fig.legend(handles=legend, loc="upper left", bbox_to_anchor=(0.035, 0.897), ncol=len(legend), frameon=False,
+    fig.text(0.04, 1 - 60 / H, title, fontsize=12.5, fontweight="bold", color=TEXT, ha="left")
+    fig.text(0.04, 1 - 102 / H, subtitle, fontsize=6.6, color=TEXT2, ha="left")
+    fig.legend(handles=legend, loc="upper left", bbox_to_anchor=(0.035, 1 - 124 / H), ncol=len(legend), frameon=False,
                fontsize=7, labelcolor=TEXT, handlelength=1.2, handleheight=0.9, columnspacing=1.4, handletextpad=0.5)
-    fig.text(0.04, 0.05, footnote, fontsize=5.6, color=TEXT2, ha="left", va="center", linespacing=1.5)
+    fig.text(0.04, 60 / H, footnote, fontsize=5.6, color=TEXT2, ha="left", va="center", linespacing=1.5)
     fig.canvas.draw()
     bb = ax.get_window_extent()
     return fig, ax, R_PX / (bb.width / xmax), R_PX / (bb.height / n)
@@ -105,7 +109,7 @@ for i, (name, setup, (v64, s64), (vf, sf), budget, local) in enumerate(rows):
         ax.add_patch(PathPatch(bar_path(v64 - 0.6, v64 + 0.6, y0, BH, rx, ry, False), fc="white", ec="none", zorder=3.5))
     ax.text(vf + 6, i, f"{vf:.1f}", va="center", ha="left", fontsize=8.5, color=TEXT, fontweight="bold", zorder=4)
     note = (f"+{vf - v64:.1f} with {budget}" + (f" · {s64} → {sf} solved" if sf != s64 else " · same solves")) if extra \
-        else f"{sf}/16 solved · {budget} is its limit" if budget == "64K" else f"{sf}/16 solved · nothing past 64K"
+        else f"{sf}/16 solved · {budget} is its limit" if budget == "64K" else f"{sf}/16 solved · no gain past 64K"
     ax.text(vf + 6, i + 0.33, note, va="center", ha="left", fontsize=5.8, color=TEXT2, zorder=4)
     names(ax, i, name, setup)
 fig.savefig(os.path.join(OUT, "budget.png"), dpi=DPI, facecolor="white")
