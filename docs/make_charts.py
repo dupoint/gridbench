@@ -21,7 +21,6 @@ MODELS = [
     ("DeepSeek V4.1 Flash 1214", "local", (344.1, 15), (363.6, 15), "192K", True),
     ("Mistral 5 Nano", "local", (360.7, 15), (403.6, 16), "192K", True),
     ("Mistral 5 Flash", "cloud", (325.5, 13), (389.1, 15), "192K", False),
-    ("Mistral 5 Nano", "cloud", (271.0, 13), (335.1, 15), "192K", False),
     ("Gemini 4 Neon", "cloud", (278.0, 13), (278.0, 13), "64K", False),
     ("Gemini 4 Hydrogen", "cloud", (205.8, 12), (205.8, 12), "64K", False),
     ("Gemini 3.8 Flash", "cloud", (204.7, 8), (204.7, 8), "64K", False),

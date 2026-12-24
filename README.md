@@ -31,6 +31,8 @@ The Reasoning Index v1 over 16 puzzles (frontier, T5 and T6), **with every model
 | Muse Glimmer 1.5 30B, Q8_0 | local, 4× RTX 3090/3090 Ti | **166.4** | 11/16 | 229.0 (192K) | 13/16 |
 | Qwen4-35B-A3B Ultra | local, 1× RTX 5090 | **122.2** | 6/16 | 191.4 (192K) | 10/16 |
 
+The charts show each model once, so Mistral 5 Nano appears there with its local run only. Its API run scored lower and is in the table above; the two are compared [below](#the-same-model-local-and-in-the-cloud).
+
 Read the caveats in [RESULTS.md](RESULTS.md) before quoting these: one seed per tier, and the 64K scores are estimated from replies made with the full budget.
 
 ### Thinking budget matters, most of all for small models
